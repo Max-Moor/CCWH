@@ -2,165 +2,298 @@
 
 *Comment refonder le comité pas à pas, et remplir ensemble les cinq documents de travail.*
 
-## Avant de commencer : à quoi sert ce guide
+## L'essentiel en 30 secondes
 
-Vous êtes six, vous voulez reprendre en main le Comité du Carnaval de Welkenraedt, et vous allez devoir parler de statuts, d'assemblée générale, de quorum ou de Moniteur belge. Ce n'est pas votre métier, et c'est normal. Ce guide est là pour vous accompagner pendant toute la soirée du 10 décembre. Il explique, dans l'ordre, ce que vous devez faire, pourquoi vous le faites, et comment remplir chacun des cinq documents qui l'accompagnent.
+- **Le but :** donner au comité des règles claires, votées par tous, puis les appliquer.
+- **Le principe :** on ne « vire » personne. Si une personne inactive part, c'est parce que la règle commune le prévoit, pas parce que six jeunes l'ont décidé.
+- **L'ordre à respecter :**
+  1. connaître les règles qui existent déjà (document 1) ;
+  2. écrire nos règles (document 2) ;
+  3. les faire voter en assemblée générale (document 3) ;
+  4. seulement ensuite, les appliquer.
+- **En parallèle :** préparer le recrutement (document 4) et le site (document 5).
+- **Prudence :** les explications juridiques sont des repères, pas un avis d'avocat. Avant toute décision qui touche une personne, faire valider par quelqu'un de compétent.
+- **Les mots techniques** sont expliqués au fil du texte et dans le lexique à la fin.
 
-Lisez-le une première fois chez vous avant la réunion. Le soir même, gardez-le ouvert à côté des documents : la personne qui anime peut le suivre chapitre par chapitre. Les mots techniques sont expliqués au fil du texte, et vous les retrouverez tous dans le lexique à la fin.
+## 1. Avant la réunion
 
-Un mot sur l'esprit de la démarche. Votre but n'est pas de « virer des vieux ». Votre but est de doter le comité de règles claires, connues de tous et votées démocratiquement, puis de les appliquer. Si vous procédez dans cet ordre, les personnes inactives quitteront le comité parce que la règle commune le prévoit, et non parce que six jeunes l'ont décidé. C'est beaucoup plus solide, juridiquement et humainement. Tout ce guide est construit autour de cette idée : d'abord connaître les règles qui existent déjà, ensuite écrire les nôtres, puis les faire voter, et seulement après les appliquer.
+### Faire les recherches (15 minutes, fait gagner 30 minutes le soir)
 
-Une dernière précaution : les explications juridiques de ce guide sont des repères pour vous aider à comprendre, pas un avis d'avocat. Avant de prendre une décision qui touche une personne (une exclusion, par exemple), faites valider le point par quelqu'un de compétent.
-
-## Première partie : préparer la réunion
-
-### Faire les recherches à l'avance
-
-La première question de la soirée sera : « Quel est notre statut juridique ? » Vous gagnerez une demi-heure si quelqu'un fait les recherches avant. Cela prend un quart d'heure sur internet.
-
-D'abord, allez sur le site de la Banque-Carrefour des Entreprises, la BCE. C'est le registre officiel de toutes les entreprises et associations de Belgique. Cherchez « KBO Public Search » dans un moteur de recherche, puis tapez « carnaval » et « Welkenraedt ». Si une association apparaît, notez son nom exact, son numéro d'entreprise (un numéro à dix chiffres qui commence par 0 ou 1), sa forme juridique (par exemple « Association sans but lucratif ») et l'adresse de son siège. Si rien n'apparaît, c'est une information importante en soi : le comité n'a probablement jamais été enregistré comme ASBL.
-
-Ensuite, si vous avez trouvé un numéro d'entreprise, allez sur le site du Moniteur belge (cherchez « Moniteur belge personnes morales » ou « eJustice »). Le Moniteur belge est le journal officiel de l'État : quand une ASBL est créée, change ses statuts ou nomme de nouveaux administrateurs, cela doit y être publié. En cherchant avec le numéro d'entreprise, vous verrez la liste de toutes les publications. Notez la date de la dernière, et si possible téléchargez les statuts (souvent la toute première publication) et la dernière liste des administrateurs.
-
-Enfin, demandez, si c'est possible sans créer de tension, aux anciens responsables s'ils ont un exemplaire des statuts, la liste officielle des membres, les derniers procès-verbaux et les comptes. Si ces documents sont difficiles à obtenir, ce n'est pas grave pour le 10 décembre : vous noterez simplement qui va les chercher.
+- **Chercher le comité à la BCE** (Banque-Carrefour des Entreprises, le registre officiel des entreprises et associations belges) :
+  - taper « KBO Public Search » dans un moteur de recherche ;
+  - chercher « carnaval » + « Welkenraedt » ;
+  - si une association apparaît, noter : son nom exact, son numéro d'entreprise (10 chiffres), sa forme juridique (ex. « Association sans but lucratif ») et l'adresse du siège ;
+  - si rien n'apparaît : c'est une information importante, le comité n'a sans doute jamais été une ASBL.
+- **Chercher au Moniteur belge** (le journal officiel de l'État, où sont publiés les statuts et les changements d'administrateurs des ASBL) :
+  - taper « Moniteur belge personnes morales » ou « eJustice » ;
+  - chercher avec le numéro d'entreprise ;
+  - noter la date de la dernière publication ;
+  - télécharger si possible les statuts et la dernière liste des administrateurs.
+- **Demander aux anciens responsables**, si c'est possible sans tension : les statuts, la liste des membres, les derniers PV, les comptes.
+- Si c'est difficile à obtenir : pas grave, on désignera quelqu'un le 10 décembre.
 
 ### Préparer le matériel
 
-Imprimez les cinq documents : un exemplaire par personne, plus un exemplaire « officiel » sur lequel le ou la secrétaire de séance notera les décisions définitives. Prévoyez des stylos, un ordinateur ou une tablette pour vérifier une information en direct, et ce guide.
+- Imprimer les 5 documents : 1 exemplaire par personne + 1 exemplaire « officiel » pour le secrétaire.
+- Prévoir : stylos, un ordinateur ou une tablette, ce guide.
 
 ### Se répartir les rôles
 
-Une réunion à six peut vite partir dans tous les sens. Décidez dès le début qui fait quoi.
-
-La personne qui **anime** lit les questions, donne la parole, et résume chaque décision avant de passer à la suite (« Donc on a décidé que… »). Ce n'est pas forcément la personne qui sera élue présidente plus tard.
-
-La personne qui est **secrétaire de séance** remplit l'exemplaire officiel des documents et note les décisions. Ses notes serviront à écrire le procès-verbal de la réunion.
-
-La personne qui est **gardienne du temps** prévient quand un sujet dure trop longtemps.
-
-Adoptez aussi une règle simple : si une question bloque la discussion plus de cinq minutes, on la met « au parking ». Cela veut dire qu'on la note à la fin de ce guide, qu'on désigne quelqu'un pour s'en occuper, et qu'on passe à la suite. Vous y reviendrez plus tard, à tête reposée.
-
-### Le programme de la soirée
-
-Comptez environ deux heures et demie. Une proposition de déroulé : dix minutes d'accueil, vingt-cinq minutes sur le statut juridique (document 1), cinquante minutes sur le règlement (document 2), une pause, vingt minutes sur l'assemblée générale (document 3), vingt minutes sur le recrutement (document 4), dix minutes sur le site (document 5) et cinq minutes de récapitulatif. Si vous manquez de temps, donnez la priorité aux documents 1, 2 et 3 : ce sont eux qui permettent de réorganiser le comité proprement. Les documents 4 et 5 peuvent être terminés lors d'une réunion suivante.
-
-## Deuxième partie : la réunion, étape par étape
-
-### Étape 0 : ouvrir la réunion
-
-Commencez par vous mettre d'accord sur l'objectif de la soirée, en une phrase : « Ce soir, on prépare les règles et l'assemblée qui permettront de relancer le comité. » Répartissez les trois rôles décrits plus haut. Notez qui est présent : cette réunion aura elle aussi son procès-verbal.
-
-### Étape 1 : savoir quelles règles s'appliquent déjà (document 1)
-
-**De quoi s'agit-il ?** Un comité de carnaval peut exister sous deux formes principales en Belgique.
-
-La première est l'**ASBL**, l'association sans but lucratif. C'est une structure officielle : elle a des statuts (son « texte fondateur »), elle est inscrite à la BCE, elle a été publiée au Moniteur belge, et elle est soumise à une loi, le Code des sociétés et des associations (le CSA). Une ASBL est une « personne morale » : elle existe juridiquement à part entière, comme une personne. Elle peut signer un contrat, ouvrir un compte bancaire, et ce sont ses biens, pas ceux de ses membres, qui répondent de ses dettes.
-
-La seconde est l'**association de fait**. C'est simplement un groupe de personnes qui agissent ensemble, sans avoir accompli de formalités. Elle n'a pas de personnalité juridique : quand « le comité » signe un contrat, ce sont en réalité les membres qui s'engagent personnellement. Aucune loi ne fixe ses règles de fonctionnement : ce sont les accords entre membres qui comptent.
-
-Il existe aussi des cas particuliers : un comité qui dépend de la commune, ou qui est une section d'une autre association. Le document 1 prévoit une case pour cela.
-
-**Pourquoi c'est si important ?** Parce que la réponse change la façon dont on peut écarter quelqu'un. Si le comité est une ASBL, la loi prévoit que l'exclusion d'un membre est décidée par l'assemblée générale, à une majorité renforcée (en principe les deux tiers des voix). Les statuts peuvent ajouter des règles. Si vous ne respectez pas cette procédure, la personne exclue pourrait contester la décision. Si le comité est une association de fait, il n'y a pas de procédure légale : c'est le règlement que vous allez écrire et faire adopter qui fera foi.
-
-**Comment remplir le document 1, concrètement.**
-
-Commencez par la **partie 1**, le tableau des recherches. Pour chaque ligne, la personne qui a fait les recherches lit ce qu'elle a trouvé, et le secrétaire le recopie dans la colonne « Résultat trouvé ». Pour chaque ligne restée vide, désignez une personne dans la dernière colonne. Par exemple : « Léa appelle la commune pour savoir si le comité reçoit un subside et sous quel nom. »
-
-Passez ensuite à la **partie 2**. Cochez une seule case. Si vous avez trouvé l'association à la BCE avec la mention « ASBL », cochez ASBL. Si vous n'avez rien trouvé et qu'il n'existe aucun statut, c'est très probablement une association de fait. Si vous n'êtes pas sûrs, cochez « On ne sait pas encore ». Ce n'est pas un échec : cela signifie seulement qu'aucune exclusion ne sera décidée tant que la question n'est pas tranchée. Remplissez ensuite les lignes du petit tableau avec ce que vous savez.
-
-Si vous êtes une ASBL, passez à la **partie 3** avec les statuts sous les yeux. Pour chaque question du tableau, cherchez l'article qui en parle et résumez-le en quelques mots. La question la plus importante est celle en gras : qui peut exclure un membre, avec quelle majorité, et le membre doit-il être entendu ? Faites attention aussi à la ligne sur les membres « réputés démissionnaires » : certains statuts prévoient qu'un membre qui ne paie pas sa cotisation ou qui ne vient plus pendant un certain temps est considéré comme ayant démissionné. Si c'est le cas, cela peut simplifier beaucoup les choses. Lisez ensuite les repères légaux qui suivent le tableau : ils expliquent ce que dit la loi.
-
-Si vous êtes une association de fait, lisez la **partie 4**. Elle pose une vraie question : faut-il profiter de la refonte pour créer une ASBL ? Ne la tranchez pas forcément ce soir. Une ASBL protège mieux les membres et rassure la commune et les sponsors, mais elle demande des formalités chaque année (comptes, assemblée, publications). Cochez la décision, ou notez une date pour en reparler.
-
-La **partie 5** est un tableau de conséquences. Trouvez la ligne qui correspond à votre situation : elle vous dit ce qu'il faudra faire pour écarter les inactifs, et quel document s'en occupe.
-
-Terminez par les **parties 6 et 7** : qui va faire valider les points juridiques (un juriste ou un notaire de votre entourage, l'administration communale, un guichet d'entreprises, une fédération de carnaval…), et quelles actions vous décidez.
-
-**Si vous êtes bloqués.** Vous ne trouvez rien et personne ne sait ? Ne perdez pas une heure là-dessus. Désignez une personne chargée d'obtenir la réponse avant une date précise, cochez « On ne sait pas encore », et continuez : le règlement (étape 2) peut être écrit dans tous les cas.
-
-**À la fin de cette étape, vous devez avoir** : soit votre statut, soit le nom de la personne qui va le trouver et pour quand.
-
-**Le piège à éviter** : commencer à parler de telle ou telle personne à exclure. À ce stade, on parle des règles, jamais des gens.
-
-### Étape 2 : écrire vos règles du jeu (document 2)
-
-**De quoi s'agit-il ?** Le **règlement d'ordre intérieur**, souvent abrégé « ROI » et appelé « protocole » sur votre site, est le mode d'emploi du comité. Il dit qui fait quoi, à quel rythme on se réunit, comment on vote, comment on devient membre, et ce qui se passe quand un membre ne vient plus. Si vous êtes une ASBL, il complète les statuts mais ne peut jamais les contredire : en cas de conflit, ce sont les statuts qui gagnent. Si vous êtes une association de fait, il devient la règle principale.
-
-**Pourquoi c'est la clé.** Le règlement transforme une question personnelle (« untel ne fait plus rien ») en question de règle (« le règlement dit qu'après tant d'absences non justifiées, on est considéré comme inactif »). Une fois voté, il s'applique à tout le monde de la même façon, y compris à vous six. C'est ce qui vous protège des conflits.
-
-**Comment le remplir, concrètement.** Le document est rédigé sous forme d'articles, comme un vrai règlement. La personne qui anime lit chaque article à voix haute. Quand il y a des cases ☐, vous cochez l'option choisie. Quand il y a des pointillés, vous écrivez un chiffre, un nom de rôle ou une durée. Si tout le monde est d'accord, vous passez à l'article suivant. Si vous n'êtes pas d'accord, chacun donne son avis en une phrase, puis vous votez à main levée.
-
-Voici les articles qui demandent le plus de réflexion.
-
-À l'**article 2**, reprenez simplement la conclusion de l'étape 1 : ASBL ou association de fait.
-
-À l'**article 4**, vous choisissez les catégories de membres. Il est souvent utile de distinguer les **membres effectifs**, qui votent et prennent les décisions, des **membres adhérents** ou bénévoles, qui donnent un coup de main sans avoir à venir à toutes les réunions. Cela permet de garder des personnes qui aident ponctuellement sans les obliger à un engagement qu'elles ne peuvent pas tenir.
-
-À l'**article 5**, vous fixez les conditions pour entrer dans le comité. Une **période d'essai** de deux ou trois réunions est une bonne idée : le nouveau découvre le comité, et le comité découvre le nouveau, avant une admission définitive.
-
-À l'**article 8**, vous listez les rôles du bureau. Le **bureau**, c'est la petite équipe qui gère le quotidien : en général un président ou une présidente, un ou une secrétaire, un trésorier ou une trésorière, parfois un vice-président. N'écrivez pas encore de noms : les membres du bureau seront élus lors de l'assemblée générale.
-
-Aux **articles 11 à 13**, vous fixez le rythme des réunions, le délai pour convoquer et le **quorum**. Le quorum, c'est le nombre minimum de membres présents pour que la réunion puisse prendre des décisions valables. Il évite que deux personnes décident seules pour tout le monde. La règle « au moins la moitié des membres effectifs » est la plus courante.
-
-À l'**article 15**, vous choisissez la **majorité**. La majorité simple veut dire qu'une proposition passe s'il y a plus de « pour » que de « contre ». La majorité des deux tiers est plus exigeante : il faut au moins deux fois plus de « pour » que de « contre ». Une bonne pratique consiste à utiliser la majorité simple pour le quotidien et les deux tiers pour les décisions importantes (modifier le règlement, exclure un membre).
-
-Les **articles 21 à 23** sont le cœur du sujet : l'inactivité et l'exclusion. Prenez votre temps. D'abord, définissez ce qu'est une absence justifiée (article 21) : maladie, travail, examens, raison familiale, à condition de prévenir avant. Ensuite, fixez le critère d'inactivité (article 22). Il doit être simple à compter et identique pour tous, par exemple un nombre d'absences non justifiées sur un nombre de réunions consécutives. C'est à vous de choisir les chiffres. Enfin, l'article 23 prévoit une procédure en cinq marches : un rappel écrit, un entretien pour comprendre la situation et proposer une solution (une pause, un changement de rôle, le passage au statut de bénévole), un constat écrit, une proposition d'exclusion où la personne peut s'expliquer, puis un vote. Cette progression est importante : elle montre que vous avez laissé une chance à chacun, et elle respecte ce qu'on appelle les **droits de la défense**, c'est-à-dire le droit de savoir ce qu'on vous reproche et de pouvoir répondre.
-
-L'**article 25** est très concret et souvent oublié : il oblige la personne qui quitte le comité à rendre les clés, le matériel, les documents et surtout les accès (compte bancaire, pages Facebook ou Instagram, adresse e-mail du comité). Pensez-y dès maintenant.
-
-À l'**article 26**, fixez un montant au-delà duquel une dépense doit être approuvée, et un montant au-delà duquel deux signatures sont nécessaires. Cela protège le trésorier autant que le comité.
-
-**Si vous êtes bloqués** sur un chiffre, choisissez une valeur raisonnable et notez qu'elle sera revue après un an d'application. Un règlement peut toujours être modifié (article 28).
-
-**À la fin de cette étape, vous devez avoir** un règlement entièrement rempli. Attention : il n'est pas encore en vigueur. Il le deviendra quand il aura été voté, à l'étape 3.
-
-**Le piège à éviter** : choisir un critère d'inactivité taillé sur mesure pour viser une personne précise. Posez-vous la question : « Est-ce que cette règle serait juste si elle s'appliquait à moi dans deux ans ? »
-
-### Étape 3 : organiser l'assemblée générale (document 3)
-
-**De quoi s'agit-il ?** L'**assemblée générale**, ou AG, est la réunion de tous les membres du comité, pas seulement des six que vous êtes. C'est l'organe le plus important : c'est elle qui vote le règlement, élit le bureau et, dans une ASBL, elle seule peut exclure un membre, modifier les statuts ou approuver les comptes.
-
-Pour qu'une AG soit valable, elle doit être **convoquée** correctement : tous les membres doivent recevoir une invitation écrite, à temps, avec l'**ordre du jour**, c'est-à-dire la liste des sujets qui seront traités. Dans une ASBL, la loi prévoit un délai d'au moins quinze jours (vérifiez si vos statuts prévoient autre chose), et la convocation est envoyée par l'organe d'administration, c'est-à-dire le conseil d'administration de l'ASBL. Une décision prise sur un sujet qui n'était pas à l'ordre du jour peut être contestée.
-
-**Comment le remplir, concrètement.**
-
-La **partie A** contient neuf questions à trancher ce soir. Choisissez une date en tenant compte du délai de convocation : si vous envoyez les invitations le lendemain de la réunion, comptez au moins quinze jours plus quelques jours de marge pour le courrier. Pensez aux fêtes de fin d'année : une AG entre Noël et Nouvel An risque d'être peu fréquentée. Décidez qui convoque officiellement. Si vous êtes une ASBL, ce sont normalement les administrateurs actuellement en place, même s'ils sont inactifs. Il faudra peut-être aller les voir pour leur demander de signer la convocation, ou utiliser la règle selon laquelle un cinquième des membres peut exiger qu'une AG soit convoquée.
-
-Point essentiel : **tous les membres actuels doivent être convoqués, y compris ceux que vous estimez inactifs.** Les écarter de la convocation serait la meilleure façon de rendre l'assemblée contestable.
-
-La **partie B** est la lettre de convocation elle-même. Complétez les pointillés (date, heure, lieu, qui signe). Relisez l'ordre du jour proposé et barrez ce qui ne vous concerne pas : par exemple, le point 10 sur les administrateurs ne sert que si vous êtes une ASBL. Le point 13 rappelle une règle importante : pendant les « divers », on peut s'informer, mais pas décider.
-
-Les **parties C à F** ne se remplissent pas ce soir. La procuration (partie C) permet à un membre absent de confier son vote à un autre membre. La feuille de présence (partie D) sert à vérifier le quorum le jour de l'AG. L'acte de candidature (partie E) permet à chacun de se présenter à un poste du bureau. La grille de résultats (partie F) sert à noter les votes. Joignez les parties C et E à la convocation.
-
-**Si vous êtes bloqués** parce que vous ne savez pas qui sont officiellement les membres (pas de registre), faites la liste la plus complète possible de toutes les personnes qui ont fait partie du comité ces dernières années, et convoquez-les toutes. Mieux vaut inviter quelqu'un de trop que d'oublier quelqu'un.
-
-**À la fin de cette étape, vous devez avoir** une date, un lieu, une convocation complétée et le nom de la personne qui l'envoie.
-
-**Le piège à éviter** : mettre des exclusions à l'ordre du jour de cette première assemblée. Ce n'est pas le moment. D'abord on fait voter le règlement et on élit le bureau. Ensuite on applique le règlement, avec ses étapes (rappel, entretien, constat). C'est seulement après qu'une exclusion pourra, si nécessaire, être soumise à une prochaine assemblée. Souvent, d'ailleurs, les personnes inactives démissionnent d'elles-mêmes quand les règles deviennent claires.
-
-### Étape 4 : préparer le recrutement, le cahier des charges et les contrats (document 4)
-
-Le document 4 a trois parties. Ce soir, vous remplissez seulement la première et vous répartissez le travail pour les deux autres.
-
-**Partie A : le recrutement.** Le comité a besoin de sang neuf. Commencez par le tableau des besoins (A1) : pour chaque pôle (cortèges, événements, communication, partenariats, logistique, trésorerie), combien de personnes faut-il, avec quel profil, et combien de temps par mois ? Donnez une priorité de 1 à 3 : vous ne pourrez pas tout recruter en même temps. Cochez ensuite les canaux de recrutement (A2) : affiches, réseaux sociaux, mouvements de jeunesse, clubs sportifs, sociétés qui participent au cortège, soirée d'information… Complétez ensuite le message d'appel (A3) : il sera publié sur la page « Rejoindre le comité » du site et sur vos réseaux. Fixez un calendrier (A4) avec une date et un responsable pour chaque étape. Enfin, décidez comment vous accueillez les nouveaux (A5) : un parrain ou une marraine, la remise du règlement, la période d'essai prévue à l'article 5 du règlement. La fiche de candidature (A6) est prête à être photocopiée.
-
-**Partie B : le cahier des charges.** Un **cahier des charges** est un document qui fixe les règles et obligations de ceux qui participent au cortège : dimensions des chars, sécurité, alcool, sonorisation, propreté, horaires, sanctions. Il protège tout le monde : les participants savent à quoi s'attendre, et le comité peut refuser un char dangereux sans que cela paraisse arbitraire. Ne le remplissez pas ce soir : il demande des informations que vous n'avez pas encore (règles de la commune et de la police, assurances). Désignez simplement la personne qui s'en charge, qui le fera avec le futur pôle cortèges.
-
-**Partie C : les contrats.** Trois modèles sont prêts. Le **contrat de fourniture** (C1) sert quand vous louez ou achetez quelque chose : matériel, boissons, sonorisation, tentes. Le **contrat de prestation** (C2) sert pour les fanfares, groupes de musique, DJ. La **convention de participation** (C3) est signée par chaque char ou groupe qui participe au cortège, et l'engage à respecter le cahier des charges. Chaque modèle comporte des clauses qu'il est utile de comprendre : l'**acompte** (une partie du prix payée à l'avance), la **caution** (une somme rendue après l'événement si tout s'est bien passé), l'**annulation** et la **force majeure** (ce qui se passe si l'événement est interdit par le bourgmestre ou annulé à cause d'une tempête), et l'**assurance en responsabilité civile** (qui paie si quelqu'un est blessé ou si quelque chose est cassé). Ce soir, désignez une personne responsable pour chaque modèle, et une personne chargée de les faire relire par quelqu'un de compétent avant la première signature.
-
-**Le piège à éviter** : signer un contrat au nom du comité avant de savoir qui en a le droit. Dans une ASBL, ce sont les statuts qui disent qui peut signer (document 1). Dans une association de fait, la personne qui signe s'engage personnellement.
-
-### Étape 5 : décider qui publie quoi sur le site (document 5)
-
-**De quoi s'agit-il ?** Le site du comité (max-moor.github.io/CCWH) doit permettre à tout le monde de suivre ce que fait le comité : procès-verbaux, cortèges, événements, documents officiels. Pour qu'il reste à jour sans devenir un fourre-tout, il faut décider qui publie quoi, et qui valide avant.
-
-**Comment le remplir.** Dans la **partie 1**, désignez la personne responsable du site, et les personnes qui auront accès en écriture. Le site est construit avec un outil appelé GitHub : les pages sont de simples fichiers texte, et une modification enregistrée sur github.com apparaît sur le site une ou deux minutes plus tard. Le fichier README du dépôt explique comment faire. Dans la **partie 2**, complétez les délais de publication. Dans la **partie 3**, relisez ensemble la liste de ce qu'on ne publie jamais. C'est très important : le site est public et le restera. Ne publiez jamais d'adresse, de numéro de téléphone personnel, de numéro de compte, de contrat signé, ni le détail d'un conflit avec une personne. Pour une exclusion, le procès-verbal mentionne seulement la décision, pas les débats. Les photos de personnes reconnaissables ne sont publiées qu'avec leur accord (et celui des parents pour les mineurs). Ces règles découlent de la protection des données personnelles, le fameux RGPD. Enfin, dans la **partie 5**, mettez un nom en face de chaque publication prévue.
-
-**À retenir** : le procès-verbal de cette réunion sera publié seulement après avoir été approuvé, au début de la réunion suivante.
-
-### Étape 6 : conclure la réunion
-
-Gardez les cinq dernières minutes pour le récapitulatif. La personne qui anime relit à voix haute toutes les décisions et toutes les actions décidées, avec leur responsable et leur échéance. Le ou la secrétaire les recopie dans le tableau ci-dessous. Fixez la date de la prochaine réunion. Relisez aussi le « parking » : chaque question reportée doit avoir un responsable.
+- **Animateur·rice :** lit les questions, donne la parole, résume chaque décision (« Donc on a décidé que… »). Ce n'est pas forcément le futur président.
+- **Secrétaire de séance :** remplit l'exemplaire officiel et note les décisions (pour le PV).
+- **Gardien·ne du temps :** prévient quand un sujet dure trop.
+- **Règle du « parking » :** si une question bloque plus de 5 minutes, on la note à la fin du guide, on désigne un responsable et on passe à la suite.
+
+### Le programme (environ 2 h 30)
+
+- 10 min : accueil et rôles
+- 25 min : statut juridique (document 1)
+- 50 min : règlement (document 2)
+- 10 min : pause
+- 20 min : assemblée générale (document 3)
+- 20 min : recrutement, cahier des charges, contrats (document 4)
+- 10 min : site (document 5)
+- 5 min : récapitulatif
+- **Si on manque de temps :** priorité aux documents 1, 2 et 3. Les documents 4 et 5 peuvent attendre la réunion suivante.
+
+## 2. La réunion, étape par étape
+
+### Étape 0 – Ouvrir la réunion
+
+- Se mettre d'accord sur l'objectif : « Ce soir, on prépare les règles et l'assemblée qui relanceront le comité. »
+- Répartir les trois rôles.
+- Noter les présents (cette réunion aura aussi son PV).
+
+### Étape 1 – Connaître les règles qui existent déjà (document 1)
+
+**De quoi s'agit-il ?** Deux formes possibles pour le comité :
+
+- **ASBL** (association sans but lucratif) :
+  - structure officielle, avec des **statuts** (son texte fondateur) ;
+  - inscrite à la BCE, publiée au Moniteur belge ;
+  - soumise à une loi : le **CSA** (Code des sociétés et des associations) ;
+  - c'est une **personne morale** : elle peut signer des contrats et avoir un compte à son nom, et ce sont ses biens (pas ceux des membres) qui répondent de ses dettes.
+- **Association de fait** :
+  - un groupe de personnes qui agissent ensemble, sans formalités ;
+  - pas de personnalité juridique : quand « le comité » signe, ce sont les membres qui s'engagent personnellement ;
+  - aucune loi ne fixe ses règles : ce sont les accords entre membres qui comptent.
+- **Cas particuliers :** comité dépendant de la commune, section d'une autre association (case « Autre »).
+
+**Pourquoi c'est important ?**
+
+- **Si ASBL :** l'exclusion d'un membre est décidée par l'assemblée générale, à une majorité renforcée (en principe les deux tiers). Les statuts peuvent ajouter des règles. Si on ne respecte pas la procédure, la personne peut contester.
+- **Si association de fait :** pas de procédure légale. C'est le règlement qu'on va écrire et faire voter qui fera foi.
+
+**Comment remplir le document 1 :**
+
+- **Partie 1 (recherches) :**
+  - la personne qui a fait les recherches lit ce qu'elle a trouvé ;
+  - le secrétaire recopie dans « Résultat trouvé » ;
+  - pour chaque ligne vide, mettre un nom dans « Qui s'en charge » (ex. : « Léa appelle la commune pour savoir si le comité reçoit un subside »).
+- **Partie 2 (conclusion) :**
+  - cocher **une seule** case ;
+  - trouvé à la BCE avec « ASBL » → ASBL ;
+  - rien trouvé, aucun statut → très probablement association de fait ;
+  - pas sûrs → « On ne sait pas encore ». Ce n'est pas un échec : on ne décide simplement aucune exclusion tant que ce n'est pas tranché ;
+  - remplir le petit tableau avec ce qu'on sait.
+- **Partie 3 (seulement si ASBL) :**
+  - relire les statuts article par article ;
+  - pour chaque question, noter l'article et le résumer en quelques mots ;
+  - **question la plus importante (en gras) :** qui peut exclure, avec quelle majorité, la personne doit-elle être entendue ?
+  - regarder la ligne « réputé démissionnaire » : certains statuts prévoient qu'un membre qui ne paie pas sa cotisation ou ne vient plus est considéré comme démissionnaire. Si c'est le cas, cela simplifie tout ;
+  - lire les repères légaux sous le tableau.
+- **Partie 4 (seulement si association de fait) :**
+  - question : faut-il créer une ASBL ?
+  - pour : protège les membres, rassure la commune et les sponsors ;
+  - contre : formalités chaque année (comptes, assemblée, publications) ;
+  - pas obligé de trancher ce soir : cocher ou noter une date pour en reparler.
+- **Partie 5 :** trouver la ligne qui correspond à votre situation. Elle dit quoi faire ensuite.
+- **Parties 6 et 7 :** qui fait valider les points juridiques (juriste ou notaire de l'entourage, commune, guichet d'entreprises, fédération de carnaval…) et quelles actions.
+
+**Si vous êtes bloqués :**
+
+- ne pas y passer une heure ;
+- désigner quelqu'un qui trouve la réponse avant une date précise ;
+- cocher « On ne sait pas encore » et continuer : le règlement peut être écrit dans tous les cas.
+
+**À la fin, vous devez avoir :** votre statut, ou le nom de qui va le trouver et pour quand.
+
+**Piège à éviter :** parler des personnes à exclure. Ici, on parle des règles, jamais des gens.
+
+### Étape 2 – Écrire nos règles du jeu (document 2)
+
+**De quoi s'agit-il ?**
+
+- Le **règlement d'ordre intérieur** (**ROI**, appelé « Protocole » sur le site) = le mode d'emploi du comité.
+- Il dit : qui fait quoi, quand on se réunit, comment on vote, comment on entre, ce qui se passe quand quelqu'un ne vient plus.
+- **Si ASBL :** il complète les statuts mais ne peut jamais les contredire (les statuts gagnent).
+- **Si association de fait :** il devient la règle principale.
+
+**Pourquoi c'est la clé ?**
+
+- Il transforme une question personnelle (« untel ne fait plus rien ») en question de règle (« après X absences non justifiées, on est inactif »).
+- Une fois voté, il s'applique à tout le monde, y compris à vous six.
+- C'est ce qui vous protège des conflits.
+
+**Comment le remplir :**
+
+- L'animateur lit chaque article à voix haute.
+- Cases ☐ → on coche l'option choisie.
+- Pointillés → on écrit un chiffre, un rôle ou une durée.
+- Tout le monde d'accord → article suivant.
+- Désaccord → chacun donne son avis en une phrase, puis vote à main levée.
+
+**Les articles qui demandent le plus de réflexion :**
+
+- **Article 2 :** reprendre la conclusion de l'étape 1 (ASBL ou association de fait).
+- **Article 4 – catégories de membres :**
+  - **membres effectifs :** votent et décident ;
+  - **membres adhérents / bénévoles :** aident ponctuellement, sans obligation de venir à toutes les réunions ;
+  - utile pour garder des gens qui aident sans leur imposer un engagement trop lourd.
+- **Article 5 – admission :** une **période d'essai** de 2 ou 3 réunions est une bonne idée (on se découvre mutuellement avant l'admission définitive).
+- **Article 8 – bureau :**
+  - le **bureau** = la petite équipe qui gère le quotidien (président·e, secrétaire, trésorier·ère, parfois vice-président·e) ;
+  - **ne pas mettre de noms** : ils seront élus à l'assemblée générale.
+- **Articles 11 à 13 – réunions :**
+  - fixer le rythme et le délai de convocation ;
+  - **quorum** = nombre minimum de présents pour que les décisions soient valables (évite que deux personnes décident pour tous) ;
+  - le plus courant : au moins la moitié des membres effectifs.
+- **Article 15 – majorité :**
+  - **majorité simple :** plus de « pour » que de « contre » ;
+  - **deux tiers :** au moins deux fois plus de « pour » que de « contre » ;
+  - bonne pratique : majorité simple pour le quotidien, deux tiers pour l'important (modifier le règlement, exclure).
+- **Articles 21 à 23 – inactivité et exclusion (le cœur du sujet, prenez votre temps) :**
+  - **article 21 :** définir l'absence justifiée (maladie, travail, examens, famille… à condition de prévenir avant) ;
+  - **article 22 :** fixer le critère d'inactivité, simple à compter et identique pour tous (ex. : X absences non justifiées sur Y réunions consécutives). Les chiffres, c'est vous qui les choisissez ;
+  - **article 23 :** procédure en 5 marches :
+    1. rappel écrit ;
+    2. entretien pour comprendre et proposer une solution (pause, autre rôle, statut de bénévole) ;
+    3. constat écrit ;
+    4. proposition d'exclusion, où la personne peut s'expliquer ;
+    5. vote ;
+  - cette progression respecte les **droits de la défense** (savoir ce qu'on vous reproche et pouvoir répondre) et montre que chacun a eu sa chance.
+- **Article 25 – départ :** la personne qui part rend clés, matériel, documents et surtout les **accès** (compte bancaire, Facebook, Instagram, e-mail du comité). Souvent oublié !
+- **Article 26 – finances :** fixer un montant au-delà duquel une dépense doit être approuvée, et un montant au-delà duquel il faut deux signatures. Protège le trésorier autant que le comité.
+
+**Si vous êtes bloqués sur un chiffre :** choisir une valeur raisonnable et noter qu'elle sera revue après un an (le règlement peut toujours être modifié, article 28).
+
+**À la fin, vous devez avoir :** un règlement entièrement rempli. **Attention :** il n'est pas encore en vigueur. Il le sera après le vote (étape 3).
+
+**Piège à éviter :** un critère taillé sur mesure pour viser quelqu'un. Se demander : « Cette règle serait-elle juste si elle s'appliquait à moi dans deux ans ? »
+
+### Étape 3 – Organiser l'assemblée générale (document 3)
+
+**De quoi s'agit-il ?**
+
+- L'**assemblée générale (AG)** = la réunion de **tous** les membres du comité, pas seulement de vous six.
+- C'est l'organe le plus important. Elle :
+  - vote le règlement ;
+  - élit le bureau ;
+  - dans une ASBL, est **la seule** à pouvoir exclure un membre, modifier les statuts ou approuver les comptes.
+- Pour être valable, elle doit être **convoquée** correctement :
+  - invitation écrite à **tous** les membres ;
+  - envoyée à temps (ASBL : au moins 15 jours avant, à vérifier dans les statuts) ;
+  - avec l'**ordre du jour** (la liste des sujets traités) ;
+  - dans une ASBL, envoyée par l'**organe d'administration** (le conseil d'administration).
+- Une décision prise sur un sujet absent de l'ordre du jour peut être contestée.
+
+**Comment remplir le document 3 :**
+
+- **Partie A (9 questions à trancher ce soir) :**
+  - **la date :** compter 15 jours de convocation + quelques jours de marge pour le courrier ;
+  - éviter la période entre Noël et Nouvel An (peu de monde) ;
+  - **qui convoque :** si ASBL, normalement les administrateurs en place, même inactifs. Il faudra peut-être leur demander de signer, ou utiliser la règle qui permet à un cinquième des membres d'exiger une AG ;
+  - **qui est convoqué : TOUS les membres actuels, y compris ceux qu'on estime inactifs.** Les écarter rendrait l'assemblée contestable.
+- **Partie B (la lettre de convocation) :**
+  - compléter date, heure, lieu, signataire ;
+  - relire l'ordre du jour et barrer ce qui ne vous concerne pas (ex. : point 10 seulement si ASBL) ;
+  - point 13 « Divers » : on peut s'informer, pas décider.
+- **Parties C à F (à ne pas remplir ce soir) :**
+  - C – **procuration :** un membre absent confie son vote à un autre ;
+  - D – **feuille de présence :** pour vérifier le quorum le jour de l'AG ;
+  - E – **acte de candidature :** pour se présenter à un poste du bureau ;
+  - F – **grille des résultats :** pour noter les votes ;
+  - joindre C et E à la convocation.
+
+**Si vous êtes bloqués** (pas de liste officielle des membres) :
+
+- lister toutes les personnes qui ont fait partie du comité ces dernières années ;
+- les convoquer toutes : mieux vaut une personne de trop qu'un oubli.
+
+**À la fin, vous devez avoir :** une date, un lieu, une convocation complétée, et qui l'envoie.
+
+**Piège à éviter : mettre des exclusions à l'ordre du jour de cette première AG.**
+
+- D'abord : voter le règlement et élire le bureau.
+- Ensuite : appliquer le règlement (rappel, entretien, constat).
+- Seulement après, si nécessaire : proposer une exclusion à une prochaine AG.
+- Souvent, les inactifs démissionnent d'eux-mêmes quand les règles deviennent claires.
+
+### Étape 4 – Recrutement, cahier des charges et contrats (document 4)
+
+- **Ce soir :** remplir la partie A, et seulement répartir le travail pour B et C.
+
+**Partie A – Recrutement (à remplir) :**
+
+- **A1 – besoins :** pour chaque pôle (cortèges, événements, communication, partenariats, logistique, trésorerie) : combien de personnes, quel profil, combien d'heures par mois, priorité de 1 à 3.
+- **A2 – canaux :** cocher (affiches, réseaux sociaux, mouvements de jeunesse, clubs sportifs, sociétés du cortège, soirée d'information…).
+- **A3 – message d'appel :** compléter. Il sera publié sur la page « Rejoindre le comité » et sur les réseaux.
+- **A4 – calendrier :** une date et un responsable par étape.
+- **A5 – accueil :** parrain/marraine, remise du règlement, période d'essai (cohérente avec l'article 5 du règlement).
+- **A6 – fiche de candidature :** prête à photocopier.
+
+**Partie B – Cahier des charges (à confier à quelqu'un) :**
+
+- **Cahier des charges** = les règles et obligations des participants au cortège (dimensions des chars, sécurité, alcool, sono, propreté, horaires, sanctions).
+- Protège tout le monde : les participants savent à quoi s'attendre, le comité peut refuser un char dangereux sans paraître arbitraire.
+- Pas à remplir ce soir : il faut d'abord des infos de la commune, de la police, des assurances.
+- Désigner un responsable (avec le futur pôle cortèges).
+
+**Partie C – Contrats (à confier à quelqu'un) :**
+
+- **C1 – contrat de fourniture :** location ou achat (matériel, boissons, sono, tentes).
+- **C2 – contrat de prestation :** fanfares, groupes, DJ.
+- **C3 – convention de participation :** signée par chaque char ou groupe du cortège, qui s'engage à respecter le cahier des charges.
+- Clauses à comprendre :
+  - **acompte :** partie du prix payée à l'avance ;
+  - **caution :** somme rendue après l'événement si tout s'est bien passé ;
+  - **annulation et force majeure :** qui paie si l'événement est interdit par le bourgmestre ou annulé à cause d'une tempête ;
+  - **assurance responsabilité civile :** qui paie si quelqu'un est blessé ou si quelque chose est cassé.
+- Désigner un responsable par modèle + une personne pour les faire relire avant la première signature.
+
+**Piège à éviter :** signer au nom du comité sans savoir qui en a le droit.
+
+- ASBL : ce sont les statuts qui le disent (document 1).
+- Association de fait : celui qui signe s'engage personnellement.
+
+### Étape 5 – Le site (document 5)
+
+**De quoi s'agit-il ?**
+
+- Le site (max-moor.github.io/CCWH) permet à tous de suivre le comité : PV, cortèges, événements, documents officiels.
+- Il faut décider qui publie quoi, et qui valide avant.
+- Le site fonctionne avec **GitHub** : les pages sont de simples fichiers texte ; une modification enregistrée sur github.com apparaît sur le site 1 à 2 minutes plus tard. Le fichier README du dépôt explique comment faire.
+
+**Comment remplir le document 5 :**
+
+- **Partie 1 :** désigner le responsable du site et qui a accès en écriture.
+- **Partie 2 :** compléter les délais de publication.
+- **Partie 3 :** relire ensemble ce qu'on ne publie **jamais** (le site est public) :
+  - adresses, téléphones personnels, numéros de compte ;
+  - contrats signés ;
+  - détails d'un conflit avec une personne (pour une exclusion, le PV mentionne seulement la décision) ;
+  - photos de personnes reconnaissables sans leur accord (et celui des parents pour les mineurs) ;
+  - ces règles viennent de la protection des données personnelles (**RGPD**).
+- **Partie 5 :** mettre un nom en face de chaque publication prévue.
+
+**À retenir :** le PV de ce soir sera publié seulement après son approbation à la réunion suivante.
+
+### Étape 6 – Conclure (5 minutes)
+
+- L'animateur relit à voix haute toutes les décisions et actions (avec responsable et échéance).
+- Le secrétaire les recopie dans le tableau ci-dessous.
+- Fixer la date de la prochaine réunion.
+- Relire le « parking » : chaque question reportée doit avoir un responsable.
 
 | Action | Responsable | Échéance |
 |---|---|---|
@@ -181,102 +314,72 @@ Gardez les cinq dernières minutes pour le récapitulatif. La personne qui anime
 | | | |
 | | | |
 
-## Troisième partie : après la réunion
+## 3. Après la réunion
 
-Dans les jours qui suivent, cinq choses doivent se passer.
+- **PV :** le secrétaire rédige le procès-verbal (modèle dans le dossier `_modeles` du site), l'envoie aux participants ; il est approuvé à la réunion suivante, puis publié.
+- **Site :** les réponses notées sont reportées dans les versions du site (règlement, cahier des charges, contrats), qui restent marquées « projet » jusqu'à leur approbation.
+- **Convocation :** elle part à la date décidée, à **tous** les membres.
+- **Recrutement :** le message d'appel est diffusé.
+- **Juridique :** les points à valider sont soumis à la personne compétente, si possible avant l'AG.
 
-Le ou la secrétaire rédige le **procès-verbal** (le compte rendu officiel) de la réunion, à partir des notes et de l'exemplaire officiel des documents. Le modèle se trouve sur le site, dans le dossier `_modeles`. Il est envoyé aux participants, puis approuvé au début de la réunion suivante, puis publié.
+## 4. Que faire si…
 
-Les réponses notées sur les documents sont reportées dans les versions du site (règlement, cahier des charges, contrats). Elles restent marquées « projet » jusqu'à leur approbation.
+- **… on ne trouve pas les statuts ?**
+  - Inscrit à la BCE → statuts publiés au Moniteur belge (en ligne) ou disponibles au greffe du tribunal de l'entreprise.
+  - Inscrit nulle part → probablement jamais eu de statuts : association de fait.
+- **… les anciens administrateurs refusent de convoquer l'AG ?**
+  - Dans une ASBL, un cinquième des membres peut exiger une AG.
+  - Faire une demande écrite, signée par ces membres, et en garder une copie.
+  - Faire valider la démarche avant de l'utiliser.
+- **… l'ancien trésorier ne transmet pas les comptes ou l'accès au compte ?**
+  - Le demander par écrit, poliment, en gardant une trace.
+  - Le règlement (article 25) prévoira cette obligation pour l'avenir.
+  - Si ça bloque : faire examiner par une personne compétente.
+- **… une personne visée par l'inactivité s'oppose à tout en AG ?**
+  - C'est son droit : c'est le jeu démocratique.
+  - Si le règlement est raisonnable et la procédure respectée, la majorité tranchera.
+  - Rester factuel et courtois : on parle de règles, pas de personnes.
+- **… on n'est pas d'accord entre nous ?**
+  - Voter. Une décision à la majorité, notée au PV, vaut mieux qu'une discussion sans fin.
+  - Rien n'est définitif : le règlement peut être modifié.
+- **… on manque de temps le 10 décembre ?**
+  - Finir les étapes 1, 2 et 3. Les étapes 4 et 5 attendront.
 
-La **convocation** à l'assemblée générale part à la date décidée, à tous les membres.
+## 5. Lexique
 
-Le **message de recrutement** est diffusé.
-
-Les **points juridiques** sont soumis à la personne compétente désignée, avant l'assemblée générale si possible.
-
-## Quatrième partie : que faire si…
-
-**… on ne trouve pas les statuts ?** Si le comité est inscrit à la BCE, les statuts sont publiés au Moniteur belge et peuvent être consultés en ligne ou demandés au greffe du tribunal de l'entreprise. S'il n'est inscrit nulle part, il n'y a probablement jamais eu de statuts : vous êtes une association de fait.
-
-**… les anciens administrateurs ne veulent pas convoquer l'assemblée ?** Dans une ASBL, la loi permet à un cinquième des membres d'exiger la convocation d'une assemblée générale. Faites une demande écrite, signée par ces membres, et gardez-en une copie. Faites valider la démarche avant de l'utiliser.
-
-**… l'ancien trésorier ne transmet pas les comptes ou l'accès au compte bancaire ?** Demandez-le par écrit, poliment, en gardant une trace. Le règlement (article 25) prévoira cette obligation pour l'avenir. Si la situation se bloque, c'est un point à faire examiner par une personne compétente.
-
-**… une personne visée par l'inactivité vient à l'assemblée et s'oppose à tout ?** C'est son droit, et c'est le jeu démocratique. Si le règlement est raisonnable et la procédure respectée, la majorité tranchera. Restez factuels et courtois : vous parlez de règles, pas de personnes.
-
-**… on n'est pas d'accord entre nous ?** Votez. Une décision prise à la majorité, consignée dans le procès-verbal, vaut mieux qu'une discussion sans fin. Et rien n'est gravé dans le marbre : le règlement peut être modifié plus tard.
-
-**… on manque de temps le 10 décembre ?** Terminez les étapes 1, 2 et 3. Les étapes 4 et 5 peuvent attendre la réunion suivante.
-
-## Lexique
-
-**Acompte** : partie du prix payée à l'avance, lors de la signature d'un contrat.
-
-**Assemblée générale (AG)** : réunion de tous les membres du comité. C'est l'organe le plus important : elle vote le règlement, élit le bureau et, dans une ASBL, peut seule exclure un membre, modifier les statuts ou approuver les comptes.
-
-**ASBL** : association sans but lucratif. Structure officielle, avec des statuts, inscrite à la BCE et publiée au Moniteur belge. Elle est une personne morale.
-
-**Association de fait** : groupe de personnes qui agissent ensemble sans structure officielle. Elle n'a pas de personnalité juridique : ses membres s'engagent personnellement.
-
-**BCE (Banque-Carrefour des Entreprises)** : registre officiel de toutes les entreprises et associations de Belgique. Consultable gratuitement en ligne.
-
-**Bureau** : petite équipe qui gère le quotidien du comité (président·e, secrétaire, trésorier·ère…).
-
-**Cahier des charges** : document qui fixe les règles et obligations des participants au cortège.
-
-**Caution** : somme versée à l'avance et rendue après l'événement si les règles ont été respectées.
-
-**Conflit d'intérêts** : situation où un membre a un intérêt personnel dans une décision (par exemple un contrat avec un proche). Il doit alors le signaler et ne pas voter.
-
-**Convocation** : invitation officielle et écrite à une réunion ou à une assemblée, avec la date, le lieu et l'ordre du jour.
-
-**CSA (Code des sociétés et des associations)** : loi belge qui fixe les règles des ASBL depuis 2019.
-
-**Décharge** : vote par lequel l'assemblée générale déclare que les administrateurs ou le bureau sortant ont correctement fait leur travail pour l'année écoulée.
-
-**Droits de la défense** : droit de toute personne visée par une sanction de savoir ce qui lui est reproché et de pouvoir s'expliquer avant la décision.
-
-**Exclusion** : décision de retirer à quelqu'un sa qualité de membre, contre son gré.
-
-**Force majeure** : événement imprévisible et inévitable (tempête, interdiction par une autorité) qui empêche d'exécuter un contrat. Le contrat dit alors qui paie quoi.
-
-**Greffe du tribunal de l'entreprise** : service où les ASBL déposent leurs statuts et leurs changements d'administrateurs avant publication au Moniteur belge.
-
-**HTVA / TVAC** : prix hors TVA / prix TVA comprise.
-
-**Majorité simple** : plus de voix « pour » que de voix « contre ».
-
-**Majorité des deux tiers** : au moins deux fois plus de voix « pour » que de voix « contre ».
-
-**Membre effectif** : membre qui a le droit de vote. **Membre adhérent** : membre ou bénévole qui participe sans droit de vote.
-
-**Moniteur belge** : journal officiel de l'État belge. Les statuts des ASBL et les nominations d'administrateurs y sont publiés.
-
-**Numéro d'entreprise** : numéro à dix chiffres attribué par la BCE à chaque entreprise ou association enregistrée.
-
-**Ordre du jour** : liste des sujets qui seront traités lors d'une réunion. On ne peut pas prendre de décision sur un sujet qui n'y figure pas.
-
-**Organe d'administration** : nom officiel du conseil d'administration d'une ASBL, composé des administrateurs.
-
-**Personne morale** : groupement qui existe juridiquement comme une personne (il peut signer, posséder, être responsable). Une ASBL en est une, une association de fait non.
-
-**Procès-verbal (PV)** : compte rendu officiel d'une réunion : qui était présent, ce qui a été discuté et décidé.
-
-**Procuration** : document par lequel un membre absent confie son vote à un autre membre.
-
-**Quorum** : nombre minimum de membres présents pour que les décisions d'une réunion soient valables.
-
-**Registre des membres** : liste officielle des membres d'une ASBL, tenue au siège.
-
-**Registre UBO** : registre fiscal où les ASBL doivent déclarer chaque année leurs administrateurs.
-
-**Règlement d'ordre intérieur (ROI)** : règlement qui précise le fonctionnement interne du comité. Sur le site, il s'appelle « Protocole ».
-
-**Responsabilité civile (RC)** : obligation de réparer un dommage causé à quelqu'un. Une assurance RC paie à votre place.
-
-**RGPD** : règlement européen sur la protection des données personnelles. Il interdit notamment de publier les informations privées de quelqu'un sans son accord.
-
-**Statuts** : texte fondateur d'une ASBL, qui fixe son nom, son but, ses membres et ses règles essentielles. Ils l'emportent sur le règlement d'ordre intérieur.
-
-**Statut juridique** : forme sous laquelle le comité existe aux yeux de la loi (ASBL, association de fait…).
+- **Acompte :** partie du prix payée à l'avance, à la signature d'un contrat.
+- **Assemblée générale (AG) :** réunion de tous les membres. Vote le règlement, élit le bureau ; dans une ASBL, seule à pouvoir exclure, modifier les statuts ou approuver les comptes.
+- **ASBL :** association sans but lucratif. Structure officielle, avec statuts, inscrite à la BCE et publiée au Moniteur belge. C'est une personne morale.
+- **Association de fait :** groupe de personnes sans structure officielle. Pas de personnalité juridique : les membres s'engagent personnellement.
+- **BCE (Banque-Carrefour des Entreprises) :** registre officiel des entreprises et associations belges, consultable gratuitement en ligne.
+- **Bureau :** petite équipe qui gère le quotidien (président·e, secrétaire, trésorier·ère…).
+- **Cahier des charges :** règles et obligations des participants au cortège.
+- **Caution :** somme versée à l'avance, rendue après l'événement si les règles ont été respectées.
+- **Conflit d'intérêts :** un membre a un intérêt personnel dans une décision (ex. contrat avec un proche) ; il le signale et ne vote pas.
+- **Convocation :** invitation officielle écrite, avec date, lieu et ordre du jour.
+- **CSA (Code des sociétés et des associations) :** loi belge qui fixe les règles des ASBL depuis 2019.
+- **Décharge :** vote par lequel l'AG reconnaît que les administrateurs ou le bureau sortant ont bien fait leur travail pour l'année.
+- **Droits de la défense :** droit de savoir ce qu'on vous reproche et de pouvoir vous expliquer avant une sanction.
+- **Exclusion :** retirer à quelqu'un sa qualité de membre, contre son gré.
+- **Force majeure :** événement imprévisible et inévitable (tempête, interdiction) qui empêche d'exécuter un contrat.
+- **Greffe du tribunal de l'entreprise :** service où les ASBL déposent statuts et changements d'administrateurs avant publication.
+- **HTVA / TVAC :** prix hors TVA / TVA comprise.
+- **Majorité simple :** plus de « pour » que de « contre ».
+- **Majorité des deux tiers :** au moins deux fois plus de « pour » que de « contre ».
+- **Membre effectif :** membre avec droit de vote.
+- **Membre adhérent :** membre ou bénévole sans droit de vote.
+- **Moniteur belge :** journal officiel de l'État belge.
+- **Numéro d'entreprise :** numéro à 10 chiffres attribué par la BCE.
+- **Ordre du jour :** liste des sujets d'une réunion. Pas de décision sur un sujet qui n'y figure pas.
+- **Organe d'administration :** nom officiel du conseil d'administration d'une ASBL.
+- **Personne morale :** groupement qui existe juridiquement comme une personne (peut signer, posséder, être responsable).
+- **Procès-verbal (PV) :** compte rendu officiel d'une réunion (présents, discussions, décisions).
+- **Procuration :** document par lequel un absent confie son vote à un autre membre.
+- **Quorum :** nombre minimum de présents pour que les décisions soient valables.
+- **Registre des membres :** liste officielle des membres d'une ASBL.
+- **Registre UBO :** registre fiscal où les ASBL déclarent chaque année leurs administrateurs.
+- **Règlement d'ordre intérieur (ROI) :** règlement du fonctionnement interne (« Protocole » sur le site).
+- **Responsabilité civile (RC) :** obligation de réparer un dommage causé à autrui ; l'assurance RC paie à votre place.
+- **RGPD :** règlement européen sur la protection des données personnelles.
+- **Statuts :** texte fondateur d'une ASBL. Ils l'emportent sur le règlement d'ordre intérieur.
+- **Statut juridique :** forme sous laquelle le comité existe aux yeux de la loi (ASBL, association de fait…).
