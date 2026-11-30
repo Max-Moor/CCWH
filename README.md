@@ -18,7 +18,7 @@ tout seul en 1 à 2 minutes.
 | `pv/index.md` | Liste des PV (se remplit toute seule) | `/pv/` |
 | `_pv/` | **Un fichier par procès-verbal** | `/pv/nom-du-fichier/` |
 | `_modeles/modele-pv.md` | Modèle de PV à copier (non publié) | — |
-| `_modeles/1-…` à `5-…` | Documents de travail internes de la refonte (statut juridique, convocation d'AG, recrutement, plan de publication) – non publiés | — |
+| `_modeles/0-…` à `5-…` | Documents de travail internes de la refonte (guide de réunion, statut juridique, convocation d'AG, recrutement, plan de publication) – non publiés | — |
 | `documents/contrats/` | Modèles vierges de contrats (fourniture, prestation, participation au cortège) | `/documents/contrats/…/` |
 | `corteges/index.md` | Informations sur les cortèges | `/corteges/` |
 | `evenements/index.md` | Calendrier des événements | `/evenements/` |
