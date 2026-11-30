@@ -69,3 +69,28 @@ Personnes ayant un accès en écriture au dépôt GitHub : …………………
 - Le lien du site est mis sur : ☐ les réseaux sociaux du comité ☐ les affiches ☐ les convocations ☐ le bulletin communal ☐ ……………………
 - Fréquence d'un message « nouveautés sur le site » : ………………………………
 - Adresse de contact publiée sur le site : ………………………………………………
+
+## 7. Projet : espace membres sur le même site
+
+Idée : une seule adresse, une partie publique pour les fans et un espace réservé aux membres, accessible par connexion (code reçu par e-mail).
+Proposition technique : contenu sur GitHub, hébergement Cloudflare Pages, protection Cloudflare Access (gratuit jusqu'à 50 personnes), nom de domaine propre (environ 10 € par an).
+
+| Question | Décision |
+|---|---|
+| On lance le projet ? ☐ oui ☐ plus tard (date : ……/……/…………) ☐ non | |
+| Nom de domaine souhaité | |
+| Qui paie le nom de domaine (budget de l'ASBL ?) | |
+| Qui gère les accès (ajouter / retirer un membre) | |
+| Qui a accès : ☐ membres effectifs ☐ administrateurs ☐ bénévoles ☐ …………… | |
+
+| Contenu | Public | Espace membres |
+|---|---|---|
+| Dates, cortèges, événements | ☐ | ☐ |
+| Photos | ☐ | ☐ |
+| PV des réunions | ☐ | ☐ |
+| Statuts et règlement | ☐ | ☐ |
+| Documents de travail, brouillons | ☐ | ☐ |
+| Coordonnées des membres | ☐ | ☐ |
+| Planning des bénévoles | ☐ | ☐ |
+| Comptes et budget | ☐ | ☐ |
+| ………………………… | ☐ | ☐ |
