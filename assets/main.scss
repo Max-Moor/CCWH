@@ -1,9 +1,85 @@
 ---
 # Ce fichier complète le style du thème minima.
+# Couleurs reprises du logo du comité.
 ---
+
+// Couleurs du comité (à définir AVANT l'import de minima)
+$ccwh-bordeaux: #812731;
+$ccwh-rouge:    #e6393d;
+$ccwh-blanc:    #ffffff;
+
+$brand-color:      $ccwh-bordeaux;
+$text-color:       #2b1b1e;
+$background-color: #fdfbfb;
 
 @import "minima";
 
+// ----- Bandeau du haut : fond bordeaux, logo et titre en blanc -----
+.site-header {
+  background: $ccwh-bordeaux;
+  border-top: 5px solid $ccwh-rouge;
+  border-bottom: 0;
+  min-height: 76px;
+}
+
+.site-title,
+.site-title:visited {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  line-height: 76px;
+  color: $ccwh-blanc;
+  font-weight: 600;
+  &:hover { text-decoration: none; }
+}
+
+.site-logo {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  box-shadow: 0 0 0 2px $ccwh-blanc;
+}
+
+.site-nav {
+  line-height: 48px;
+
+  .page-link {
+    color: $ccwh-blanc;
+    &:hover { color: #ffd7d8; }
+  }
+}
+
+@media screen and (max-width: 600px) {
+  .site-title-text { font-size: 18px; line-height: 1.2; }
+  .site-title { line-height: 1.2; padding: 10px 56px 10px 0; }
+  .site-nav {
+    top: 14px;
+    background-color: $ccwh-bordeaux;
+    border-color: $ccwh-rouge;
+    line-height: $base-line-height * $base-font-size;
+    .menu-icon > svg path { fill: $ccwh-blanc; }
+  }
+}
+
+// ----- Titres et liens -----
+h1, h2, h3,
+.post-title, .page-heading {
+  color: $ccwh-bordeaux;
+}
+
+h2 {
+  border-bottom: 2px solid $ccwh-rouge;
+  padding-bottom: 0.2em;
+}
+
+a:hover { color: $ccwh-rouge; }
+
+// ----- Bas de page -----
+.site-footer {
+  border-top: 5px solid $ccwh-bordeaux;
+}
+
+// ----- Encadrés « à compléter » -----
 .a-completer {
   background: #fff4d6;
   border-left: 4px solid #e0a800;
@@ -16,6 +92,12 @@
   margin-bottom: 0.5em;
 }
 
+// ----- Tableaux -----
 table {
   width: 100%;
+}
+
+table th {
+  background-color: $ccwh-bordeaux;
+  color: $ccwh-blanc;
 }

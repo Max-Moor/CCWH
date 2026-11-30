@@ -1,4 +1,4 @@
-# Site du Comité du Carnaval de Welkenraedt (CCWH)
+# Site du Comité du Carnaval Welkenraedt-Herbesthal (CCWH)
 
 Ce dépôt contient le site public du comité : procès-verbaux de réunion, cortèges,
 événements, documents officiels et présentation du comité.
