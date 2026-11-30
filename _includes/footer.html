@@ -1,0 +1,31 @@
+{%- comment -%}
+  Bas de page du site (remplace celui du thème minima).
+  Les contacts se modifient dans _data/accueil.yml (rubrique « contact »).
+{%- endcomment -%}
+{%- assign contact = site.data.accueil.contact -%}
+<footer class="ccwh-pied">
+  <div class="ccwh-bande" aria-hidden="true"></div>
+  <div class="ccwh-conteneur ccwh-pied-grille">
+    <div class="ccwh-pied-asbl">
+      <div class="ccwh-pied-nom">
+        <img src="{{ "/assets/images/logo-ccwh.png" | relative_url }}" alt="" width="48" height="48">
+        <span>{{ site.title | escape }}</span>
+      </div>
+      <span>ASBL C.C.W-H. · BCE 0564.911.073</span>
+    </div>
+    <div class="ccwh-pied-liens">
+      <span class="ccwh-pied-titre">Le site</span>
+      <a href="{{ '/corteges/' | relative_url }}">Cortèges</a>
+      <a href="{{ '/evenements/' | relative_url }}">Événements</a>
+      <a href="{{ '/documents/' | relative_url }}">Documents officiels</a>
+      <a href="{{ '/espace-comite/' | relative_url }}">Espace comité</a>
+    </div>
+    <div class="ccwh-pied-liens">
+      <span class="ccwh-pied-titre">Contact</span>
+      {%- if contact.email != "" and contact.email %}<a href="mailto:{{ contact.email }}">{{ contact.email }}</a>{% else %}<span>[adresse e-mail du comité]</span>{% endif %}
+      {%- if contact.facebook != "" and contact.facebook %}<a href="{{ contact.facebook }}">Facebook</a>{% else %}<span>[page Facebook]</span>{% endif %}
+      {%- if contact.instagram != "" and contact.instagram %}<a href="{{ contact.instagram }}">Instagram</a>{% else %}<span>[compte Instagram]</span>{% endif %}
+    </div>
+  </div>
+  <div class="ccwh-conteneur ccwh-pied-bas">© Comité du Carnaval Welkenraedt-Herbesthal</div>
+</footer>

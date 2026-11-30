@@ -14,7 +14,10 @@ tout seul en 1 à 2 minutes.
 
 | Fichier / dossier | Ce qu'il contient | Adresse sur le site |
 |---|---|---|
-| `index.md` | Page d'accueil | `/` |
+| `_data/accueil.yml` | **Contenu de la page d'accueil** : prochain cortège, agenda, photos, actualités, contacts | `/` |
+| `_data/espace_comite.yml` | **Contenu de l'espace comité** : prochaine réunion, tâches, agenda interne, rôles | `/espace-comite/` |
+| `index.md` | Page d'accueil (ne contient que la mise en page, rien à modifier) | `/` |
+| `espace-comite/index.md` | Tableau de bord de l'espace comité | `/espace-comite/` |
 | `pv/index.md` | Liste des PV (se remplit toute seule) | `/pv/` |
 | `_pv/` | **Un fichier par procès-verbal** | `/pv/nom-du-fichier/` |
 | `_modeles/modele-pv.md` | Modèle de PV à copier (non publié) | — |
@@ -32,7 +35,26 @@ un encadré jaune « À compléter » sur le site. Une fois une section remplie,
 
 ---
 
-## 2. Ajouter un procès-verbal (PV)
+## 2. Mettre à jour l'accueil et l'espace comité
+
+Tout le contenu de ces deux pages est rangé dans deux fichiers faciles à lire :
+
+- `_data/accueil.yml` : nom et date du prochain cortège (la date active le compte à rebours),
+  événements de l'agenda, photos, actualités, adresses de contact ;
+- `_data/espace_comite.yml` : prochaine réunion, tâches, agenda interne, qui fait quoi.
+
+Ouvrir le fichier sur github.com, cliquer sur le crayon ✏️, changer le texte **entre guillemets**,
+puis **Commit changes**. Les lignes commençant par `#` sont des explications.
+Garder les espaces au début des lignes tels quels : ils comptent.
+Une ligne `exemple: true` affiche un badge jaune « Exemple » : la supprimer quand l'élément est réel.
+
+> ⚠️ **L'espace comité est en accès libre pour l'instant.** Tout ce qui s'y trouve est visible
+> par n'importe qui sur internet. N'y mettre ni coordonnées, ni montants, ni données bancaires,
+> ni contrats signés. Une vraie connexion pourra être ajoutée plus tard.
+
+---
+
+## 3. Ajouter un procès-verbal (PV)
 
 ### Sur github.com (le plus simple)
 
@@ -56,7 +78,7 @@ Le PV apparaît automatiquement dans la liste de la page **Procès-verbaux**, tr
 
 ---
 
-## 3. Modifier une page
+## 4. Modifier une page
 
 1. Ouvrir le fichier sur github.com (par exemple `evenements/index.md`).
 2. Cliquer sur l'icône crayon ✏️ (**Edit this file**).
@@ -80,7 +102,7 @@ il contient le titre et l'adresse de la page.
 
 ---
 
-## 4. Mettre le site en ligne avec GitHub Pages
+## 5. Mettre le site en ligne avec GitHub Pages
 
 À faire **une seule fois**, après avoir créé le dépôt sur GitHub et y avoir envoyé ces fichiers :
 
@@ -99,7 +121,7 @@ une croix rouge = erreur, souvent une faute de frappe dans le bloc `---` en haut
 
 ---
 
-## 5. Changer le menu ou le titre du site
+## 6. Changer le menu ou le titre du site
 
 Ouvrir `_config.yml` :
 
@@ -109,7 +131,7 @@ Ouvrir `_config.yml` :
 
 ---
 
-## 6. Prévisualiser le site sur son ordinateur (facultatif)
+## 7. Prévisualiser le site sur son ordinateur (facultatif)
 
 Réservé à ceux qui veulent tester avant de publier. Il faut Ruby installé, puis :
 
@@ -122,7 +144,7 @@ Le site est alors visible sur <http://localhost:4000>.
 
 ---
 
-## 7. Qui gère ce site ?
+## 8. Qui gère ce site ?
 
 | Rôle | Personne |
 |---|---|

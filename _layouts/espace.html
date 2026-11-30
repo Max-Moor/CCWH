@@ -1,0 +1,111 @@
+---
+layout: base
+---
+{%- comment -%}
+  Mise en page du tableau de bord de l'espace comité.
+  Le CONTENU (réunion, tâches, agenda, rôles) se modifie dans _data/espace_comite.yml.
+{%- endcomment -%}
+{%- assign e = site.data.espace_comite -%}
+{%- assign r = e.prochaine_reunion -%}
+<div class="ccwh-espace ccwh-conteneur">
+
+  <p class="ccwh-avertissement">{% include icone.html nom="alerte" %}
+    <span><strong>Accès libre pour l’instant.</strong> Tout ce qui est publié ici est visible par n’importe qui sur internet&#160;: n’y mettez ni coordonnées, ni montants, ni contrats signés, ni rien de personnel.</span>
+  </p>
+
+  <div class="ccwh-espace-grille">
+    <nav class="ccwh-menu-espace" aria-label="Menu de l'espace comité">
+      <a class="actif" href="{{ '/espace-comite/' | relative_url }}">{% include icone.html nom="tableau" %}Tableau de bord</a>
+      <a href="{{ '/pv/' | relative_url }}">{% include icone.html nom="pv" %}Procès-verbaux</a>
+      <a href="{{ '/documents/' | relative_url }}">{% include icone.html nom="dossier" %}Documents officiels</a>
+      <a href="{{ '/documents/contrats/' | relative_url }}">{% include icone.html nom="contrat" %}Contrats</a>
+      <a href="{{ '/comite/' | relative_url }}">{% include icone.html nom="membres" %}Membres et rôles</a>
+      <a href="{{ '/comite/recrutement/' | relative_url }}">{% include icone.html nom="recrutement" %}Recrutement</a>
+      <hr>
+      <a href="{{ '/' | relative_url }}">{% include icone.html nom="retour" %}Site public</a>
+    </nav>
+
+    <div class="ccwh-espace-contenu">
+      <h1>Espace comité</h1>
+
+      <section class="ccwh-reunion">
+        <div class="ccwh-reunion-date">
+          {%- if r.date != "" and r.date -%}
+            <strong>{{ r.date | date: "%d" }}</strong><span>{{ r.date | date: "%m/%Y" }}</span>
+          {%- else -%}
+            <strong>--</strong><span>[date]</span>
+          {%- endif -%}
+        </div>
+        <div class="ccwh-reunion-texte">
+          <span class="ccwh-surtitre">Prochaine réunion</span>
+          <span class="ccwh-carte-titre">{{ r.titre }}</span>
+          <span>{{ r.heure | default: "[HH:MM]" }} · {{ r.lieu | default: "[lieu]" }}</span>
+        </div>
+        {%- if r.ordre_du_jour != "" and r.ordre_du_jour -%}
+        <a class="ccwh-btn ccwh-btn-blanc" href="{{ r.ordre_du_jour | relative_url }}">Ordre du jour</a>
+        {%- endif -%}
+      </section>
+
+      <div class="ccwh-grille-espace">
+        <section class="ccwh-carte">
+          <h2>Tâches en cours</h2>
+          <ul class="ccwh-liste">
+            {%- for t in e.taches -%}
+            <li class="{% if t.fait %}fait{% endif %}">
+              <span class="ccwh-case" aria-hidden="true">{% if t.fait %}✓{% endif %}</span>
+              <span class="ccwh-liste-texte">{{ t.titre }}{% if t.qui != "" and t.qui %} <em>({{ t.qui }})</em>{% endif %}{% if t.exemple %} <span class="ccwh-exemple">Exemple</span>{% endif %}</span>
+              <span class="ccwh-discret">{{ t.echeance }}</span>
+            </li>
+            {%- endfor -%}
+          </ul>
+        </section>
+
+        <section class="ccwh-carte">
+          <h2>Derniers procès-verbaux</h2>
+          {%- assign liste_pv = site.pv | sort: "date" | reverse -%}
+          {%- if liste_pv.size > 0 -%}
+          <ul class="ccwh-liste">
+            {%- for pv in liste_pv limit: 4 -%}
+            <li>{% include icone.html nom="pv" %}<a class="ccwh-liste-texte" href="{{ pv.url | relative_url }}">{{ pv.title }}</a><span class="ccwh-discret">{{ pv.statut }}</span></li>
+            {%- endfor -%}
+          </ul>
+          {%- else -%}
+          <p class="ccwh-discret">Aucun PV publié pour l’instant. Le premier sera celui de la réunion du 10 décembre.</p>
+          {%- endif -%}
+          <a href="{{ '/pv/' | relative_url }}">Tous les PV →</a>
+        </section>
+
+        <section class="ccwh-carte">
+          <h2>Documents</h2>
+          <ul class="ccwh-liste">
+            <li>{% include icone.html nom="dossier" %}<a class="ccwh-liste-texte" href="{{ '/documents/protocole/' | relative_url }}">Protocole</a></li>
+            <li>{% include icone.html nom="dossier" %}<a class="ccwh-liste-texte" href="{{ '/documents/cahier-des-charges/' | relative_url }}">Cahier des charges</a></li>
+            <li>{% include icone.html nom="dossier" %}<a class="ccwh-liste-texte" href="{{ '/documents/contrats/' | relative_url }}">Modèles de contrats</a></li>
+          </ul>
+          <a href="{{ '/documents/' | relative_url }}">Tous les documents →</a>
+        </section>
+
+        <section class="ccwh-carte">
+          <h2>Agenda interne</h2>
+          <ul class="ccwh-liste">
+            {%- for d in e.agenda_interne -%}
+            <li><strong class="ccwh-agenda-date">{{ d.date }}</strong><span class="ccwh-liste-texte">{{ d.titre }}{% if d.exemple %} <span class="ccwh-exemple">Exemple</span>{% endif %}</span></li>
+            {%- endfor -%}
+          </ul>
+        </section>
+      </div>
+
+      <section class="ccwh-carte">
+        <h2>Qui fait quoi</h2>
+        <p class="ccwh-discret">Les fonctions seront réparties par le conseil d’administration.</p>
+        <div class="ccwh-roles">
+          {%- for x in e.roles -%}
+          <div><span class="ccwh-discret">{{ x.role }}</span><strong>{{ x.nom | default: "[À compléter]" }}</strong></div>
+          {%- endfor -%}
+        </div>
+      </section>
+
+      {{ content }}
+    </div>
+  </div>
+</div>

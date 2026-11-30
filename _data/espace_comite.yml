@@ -1,0 +1,52 @@
+# ------------------------------------------------------------------
+# Contenu de l'ESPACE COMITÉ (/espace-comite/)
+# ------------------------------------------------------------------
+# ATTENTION : pour l'instant cet espace est en accès libre.
+# Tout ce qui est écrit ici est visible par n'importe qui sur internet.
+# Ne jamais y mettre : téléphones, adresses, montants, données bancaires,
+# contrats signés, ni rien de personnel sur les membres.
+
+prochaine_reunion:
+  titre: "Réunion du comité"
+  date: "2026-12-10"     # format AAAA-MM-JJ
+  heure: ""              # par exemple 20:00
+  lieu: ""
+  ordre_du_jour: ""      # lien vers l'ordre du jour, si publié
+
+# ----- Tâches en cours -----
+# fait: true coche la tâche. exemple: true affiche un badge « Exemple ».
+taches:
+  - titre: "Relire les statuts avant la réunion"
+    qui: ""
+    echeance: "avant le 10/12"
+    fait: false
+  - titre: "[Tâche confiée par le comité]"
+    qui: "[Qui]"
+    echeance: "[échéance]"
+    fait: false
+    exemple: true
+
+# ----- Agenda interne -----
+agenda_interne:
+  - date: "10/12"
+    titre: "Réunion du comité"
+  - date: "[JJ/MM]"
+    titre: "Assemblée générale"
+    exemple: true
+  - date: "[JJ/MM]"
+    titre: "Montage des chars"
+    exemple: true
+
+# ----- Qui fait quoi -----
+# Les fonctions sont réparties par le conseil d'administration.
+roles:
+  - role: "Président"
+    nom: ""
+  - role: "Secrétaire"
+    nom: ""
+  - role: "Trésorier"
+    nom: ""
+  - role: "Responsable cortège"
+    nom: ""
+  - role: "Communication"
+    nom: ""
