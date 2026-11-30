@@ -1,0 +1,128 @@
+# Site du Comité du Carnaval de Welkenraedt (CCWH)
+
+Ce dépôt contient le site public du comité : procès-verbaux de réunion, cortèges,
+événements, documents officiels et présentation du comité.
+
+Le site est construit automatiquement par **GitHub Pages** à partir de simples fichiers
+texte au format **Markdown** (`.md`). Aucune connaissance en programmation n'est nécessaire :
+on modifie un fichier directement sur github.com, on enregistre, et le site se met à jour
+tout seul en 1 à 2 minutes.
+
+---
+
+## 1. Organisation des fichiers
+
+| Fichier / dossier | Ce qu'il contient | Adresse sur le site |
+|---|---|---|
+| `index.md` | Page d'accueil | `/` |
+| `pv/index.md` | Liste des PV (se remplit toute seule) | `/pv/` |
+| `_pv/` | **Un fichier par procès-verbal** | `/pv/nom-du-fichier/` |
+| `_modeles/modele-pv.md` | Modèle de PV à copier (non publié) | — |
+| `corteges/index.md` | Informations sur les cortèges | `/corteges/` |
+| `evenements/index.md` | Calendrier des événements | `/evenements/` |
+| `documents/` | Protocole, cahier des charges, contrats | `/documents/` |
+| `comite/` | Membres, rôles, recrutement | `/comite/` |
+| `_config.yml` | Réglages du site (titre, menu…) | — |
+| `_layouts/`, `assets/` | Mise en page et style (à ne pas toucher sauf besoin) | — |
+
+Les emplacements à remplir sont signalés par **`[À compléter]`**, `JJ/MM/AAAA`, ou par
+un encadré jaune « À compléter » sur le site. Une fois une section remplie, supprimer l'encadré.
+
+---
+
+## 2. Ajouter un procès-verbal (PV)
+
+### Sur github.com (le plus simple)
+
+1. Ouvrir le fichier `_modeles/modele-pv.md`, cliquer sur l'icône **Copier** (« Copy raw file »).
+2. Aller dans le dossier `_pv`, cliquer sur **Add file → Create new file**.
+3. Nommer le fichier avec la date de la réunion : **`AAAA-MM-JJ-reunion.md`**
+   (exemple : `2027-01-15-reunion.md`). Pas d'espaces ni d'accents dans le nom.
+4. Coller le modèle, puis remplir :
+   - en haut, entre les deux lignes `---` : `title`, `date` (format `AAAA-MM-JJ`), `type_reunion`, `statut` ;
+   - en dessous : présences, ordre du jour, décisions, actions.
+5. En bas de page, cliquer sur **Commit changes** avec un message du type « Ajout PV du 15/01/2027 ».
+
+Le PV apparaît automatiquement dans la liste de la page **Procès-verbaux**, trié par date.
+
+### Bonnes pratiques
+
+- Publier le PV **après son approbation** (ou indiquer `statut: "Projet"` en attendant).
+- Ne pas publier d'informations privées : adresses, numéros de téléphone personnels,
+  données bancaires, informations médicales ou sur la vie privée des membres.
+- Pour corriger un PV déjà publié, modifier simplement le fichier (icône crayon ✏️).
+
+---
+
+## 3. Modifier une page
+
+1. Ouvrir le fichier sur github.com (par exemple `evenements/index.md`).
+2. Cliquer sur l'icône crayon ✏️ (**Edit this file**).
+3. Modifier le texte, puis **Commit changes**.
+
+Petit mémo Markdown :
+
+```markdown
+## Un titre de section
+**texte en gras**, *texte en italique*
+- un élément de liste
+[texte du lien](https://adresse.be)
+
+| Colonne 1 | Colonne 2 |
+|-----------|-----------|
+| valeur    | valeur    |
+```
+
+Ne pas effacer le bloc entre les deux lignes `---` tout en haut de chaque fichier :
+il contient le titre et l'adresse de la page.
+
+---
+
+## 4. Mettre le site en ligne avec GitHub Pages
+
+À faire **une seule fois**, après avoir créé le dépôt sur GitHub et y avoir envoyé ces fichiers :
+
+1. Sur la page du dépôt, aller dans **Settings** (Paramètres).
+2. Dans le menu de gauche, cliquer sur **Pages**.
+3. Sous **Build and deployment** :
+   - **Source** : *Deploy from a branch* ;
+   - **Branch** : `main` et dossier `/ (root)`, puis **Save**.
+4. Attendre 1 à 2 minutes et rafraîchir : l'adresse du site s'affiche en haut
+   (du type `https://<nom-du-compte>.github.io/<nom-du-depot>/`).
+
+Le dépôt doit être **public** pour utiliser GitHub Pages avec un compte gratuit.
+
+Pour suivre la publication : onglet **Actions** du dépôt (une coche verte = site à jour,
+une croix rouge = erreur, souvent une faute de frappe dans le bloc `---` en haut d'un fichier).
+
+---
+
+## 5. Changer le menu ou le titre du site
+
+Ouvrir `_config.yml` :
+
+- `title` et `description` : nom et présentation du site ;
+- `email` : adresse de contact affichée en bas de page ;
+- `header_pages` : la liste (et l'ordre) des onglets du menu.
+
+---
+
+## 6. Prévisualiser le site sur son ordinateur (facultatif)
+
+Réservé à ceux qui veulent tester avant de publier. Il faut Ruby installé, puis :
+
+```bash
+bundle install
+bundle exec jekyll serve
+```
+
+Le site est alors visible sur <http://localhost:4000>.
+
+---
+
+## 7. Qui gère ce site ?
+
+| Rôle | Personne |
+|---|---|
+| Responsable du site | [À compléter] |
+| Publication des PV (secrétaire) | [À compléter] |

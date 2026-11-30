@@ -1,0 +1,55 @@
+# ------------------------------------------------------------------
+# Configuration du site du Comité du Carnaval de Welkenraedt (CCWH)
+# ------------------------------------------------------------------
+# Après chaque modification de ce fichier, GitHub Pages reconstruit
+# le site automatiquement (compter 1 à 2 minutes).
+
+title: Comité du Carnaval de Welkenraedt
+description: >-
+  Site officiel du comité : procès-verbaux de réunion, cortèges,
+  événements et documents officiels, accessibles à tous en permanence.
+lang: fr-BE
+
+# Adresse de contact affichée en bas de page (à compléter, ou laisser vide)
+email: ""
+
+# Thème officiellement pris en charge par GitHub Pages
+theme: minima
+
+minima:
+  date_format: "%d/%m/%Y"
+
+# Menu du haut : l'ordre de cette liste = l'ordre des onglets
+header_pages:
+  - pv/index.md
+  - corteges/index.md
+  - evenements/index.md
+  - documents/index.md
+  - comite/index.md
+
+# Les procès-verbaux sont rangés dans le dossier _pv
+collections:
+  pv:
+    output: true
+    permalink: /pv/:name/
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: page
+  - scope:
+      path: ""
+      type: pv
+    values:
+      layout: pv
+
+plugins:
+  - jekyll-seo-tag
+
+# Fichiers qui ne doivent pas apparaître sur le site
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - _modeles/

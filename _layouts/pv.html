@@ -1,0 +1,18 @@
+---
+layout: default
+---
+<article class="post">
+  <header class="post-header">
+    <p class="pv-retour"><a href="{{ '/pv/' | relative_url }}">← Tous les procès-verbaux</a></p>
+    <h1 class="post-title">{{ page.title | escape }}</h1>
+    <p class="post-meta">
+      {%- if page.date %}Réunion du {{ page.date | date: "%d/%m/%Y" }}{% endif -%}
+      {%- if page.type_reunion %} · {{ page.type_reunion }}{% endif -%}
+      {%- if page.statut %} · <strong>{{ page.statut }}</strong>{% endif -%}
+    </p>
+  </header>
+
+  <div class="post-content">
+    {{ content }}
+  </div>
+</article>
