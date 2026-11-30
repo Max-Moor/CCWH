@@ -1,0 +1,15 @@
+{%- comment -%}
+  Squelette « pleine largeur » (sans la colonne étroite du thème minima),
+  utilisé par la page d'accueil et l'espace comité.
+{%- endcomment -%}
+<!DOCTYPE html>
+<html lang="{{ page.lang | default: site.lang | default: "fr" }}">
+  {%- include head.html -%}
+  <body>
+    {%- include header.html -%}
+    <main class="ccwh-plein" aria-label="Contenu">
+      {{ content }}
+    </main>
+    {%- include footer.html -%}
+  </body>
+</html>

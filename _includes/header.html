@@ -27,6 +27,7 @@
             <a class="page-link" href="{{ my_page.url | relative_url }}">{{ my_page.title | escape }}</a>
             {%- endif -%}
           {%- endfor -%}
+          <a class="page-link ccwh-btn-espace" href="{{ "/espace-comite/" | relative_url }}">{% include icone.html nom="cadenas" %} Espace comité</a>
         </div>
       </nav>
     {%- endif -%}

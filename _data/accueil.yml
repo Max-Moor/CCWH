@@ -1,0 +1,74 @@
+# ------------------------------------------------------------------
+# Contenu de la PAGE D'ACCUEIL
+# ------------------------------------------------------------------
+# Modifier le texte entre guillemets, puis « Commit changes ».
+# Laisser "" (vide) quand une information n'est pas encore connue :
+# le site affiche alors un emplacement « à compléter ».
+# Les lignes qui commencent par # sont des explications, elles ne s'affichent pas.
+
+saison: "[ANNÉE]"
+
+# ----- Carte « Prochain cortège » (en haut) et bloc « Le cortège » -----
+prochain_cortege:
+  nom: "[Nom du cortège]"
+  date: ""            # format AAAA-MM-JJ, par exemple 2027-02-14 (active le compte à rebours)
+  heure_depart: ""    # format HH:MM, par exemple 14:30
+  rassemblement: ""   # par exemple "13:30, place de la gare"
+  arrivee: ""
+  parcours: ""        # par exemple "Rue 1 → Rue 2 → Rue 3"
+  plan: ""            # image du parcours, par exemple /assets/images/parcours.jpg
+
+# ----- Agenda de la saison (4 cartes maximum sur l'accueil) -----
+# exemple: true affiche un badge jaune « Exemple ». Supprimer cette ligne pour un vrai événement.
+agenda:
+  - jour: "JJ"
+    mois: "Mois"
+    titre: "Proclamation du Prince"
+    infos: "[HH:MM] · [lieu]"
+    exemple: true
+  - jour: "JJ"
+    mois: "Mois"
+    titre: "Bal du carnaval"
+    infos: "[HH:MM] · [lieu]"
+    exemple: true
+  - jour: "JJ"
+    mois: "Mois"
+    titre: "Grand cortège"
+    infos: "[HH:MM] · [lieu]"
+    exemple: true
+  - jour: "JJ"
+    mois: "Mois"
+    titre: "Soirée de clôture"
+    infos: "[HH:MM] · [lieu]"
+    exemple: true
+
+# ----- Photos -----
+# Envoyer les photos dans le dossier assets/images/photos/, puis ajouter une ligne par photo :
+#   - fichier: /assets/images/photos/cortege-2027-01.jpg
+#     legende: "Le cortège 2027"
+# Tant que la liste est vide, des cases « Photo à venir » s'affichent.
+photos: []
+
+# ----- Actualités (3 maximum sur l'accueil) -----
+actus:
+  - date: "[JJ/MM/AAAA]"
+    titre: "Un nouveau souffle pour le comité"
+    texte: "[Texte court de l’article : 2 à 3 phrases pour donner envie de lire la suite.]"
+    lien: ""
+    exemple: true
+  - date: "[JJ/MM/AAAA]"
+    titre: "Inscriptions ouvertes pour le cortège"
+    texte: "[Texte court de l’article : 2 à 3 phrases pour donner envie de lire la suite.]"
+    lien: ""
+    exemple: true
+  - date: "[JJ/MM/AAAA]"
+    titre: "Retour en images sur la saison passée"
+    texte: "[Texte court de l’article : 2 à 3 phrases pour donner envie de lire la suite.]"
+    lien: ""
+    exemple: true
+
+# ----- Bas de page -----
+contact:
+  email: ""
+  facebook: ""    # adresse complète, par exemple https://www.facebook.com/...
+  instagram: ""

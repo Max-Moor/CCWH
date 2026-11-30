@@ -1,0 +1,168 @@
+---
+layout: base
+---
+{%- comment -%}
+  Mise en page de la page d'accueil.
+  Le CONTENU (dates, agenda, actus, photos…) se modifie dans _data/accueil.yml,
+  pas ici.
+{%- endcomment -%}
+{%- assign a = site.data.accueil -%}
+{%- assign c = a.prochain_cortege -%}
+<div class="ccwh-accueil">
+
+<section class="ccwh-hero ccwh-arlequin">
+  <div class="ccwh-conteneur ccwh-hero-grille">
+    <div class="ccwh-hero-texte">
+      <span class="ccwh-pastille">Saison de carnaval {{ a.saison }}</span>
+      <h1 class="ccwh-hero-titre">Le carnaval, c’est chez nous&#160;!</h1>
+      <p class="ccwh-hero-intro">Cortèges, bals, soirées et tradition&#160;: toutes les infos du carnaval de Welkenraedt et Herbesthal, au même endroit.</p>
+      <div class="ccwh-boutons">
+        <a class="ccwh-btn ccwh-btn-blanc" href="#cortege">Voir le prochain cortège</a>
+        <a class="ccwh-btn ccwh-btn-contour" href="#agenda">Agenda de la saison</a>
+      </div>
+    </div>
+
+    <div class="ccwh-carte-cortege">
+      <span class="ccwh-surtitre">Prochain cortège</span>
+      <span class="ccwh-carte-titre">{{ c.nom | default: "[Nom du cortège]" }}</span>
+      <div class="ccwh-decompte" data-date="{{ c.date }}" data-heure="{{ c.heure_depart }}">
+        <div><strong data-unite="jours">--</strong><span>jours</span></div>
+        <div><strong data-unite="heures">--</strong><span>heures</span></div>
+        <div><strong data-unite="minutes">--</strong><span>minutes</span></div>
+      </div>
+      <ul class="ccwh-infos">
+        <li>{% include icone.html nom="calendrier" %}
+          {% if c.date != "" and c.date %}{{ c.date | date: "%d/%m/%Y" }}{% else %}[JJ/MM/AAAA]{% endif %}
+          – départ {{ c.heure_depart | default: "[HH:MM]" }}</li>
+        <li>{% include icone.html nom="lieu" %} Rassemblement&#160;: {{ c.rassemblement | default: "[lieu]" }}</li>
+      </ul>
+    </div>
+  </div>
+</section>
+<div class="ccwh-bande" aria-hidden="true"></div>
+
+<section id="cortege" class="ccwh-conteneur ccwh-section">
+  <div class="ccwh-entete-section">
+    <div>
+      <span class="ccwh-surtitre-rouge">Le grand rendez-vous</span>
+      <h2>Le cortège</h2>
+    </div>
+    <a href="{{ '/corteges/' | relative_url }}">Tous les cortèges →</a>
+  </div>
+  <div class="ccwh-cortege">
+    <div class="ccwh-carte ccwh-cortege-infos">
+      <dl>
+        <dt>Date</dt><dd>{% if c.date != "" and c.date %}{{ c.date | date: "%d/%m/%Y" }}{% else %}[JJ/MM/AAAA]{% endif %}</dd>
+        <dt>Rassemblement</dt><dd>{{ c.rassemblement | default: "[HH:MM], [lieu]" }}</dd>
+        <dt>Départ</dt><dd>{{ c.heure_depart | default: "[HH:MM]" }}</dd>
+        <dt>Arrivée</dt><dd>{{ c.arrivee | default: "[HH:MM], [lieu]" }}</dd>
+        <dt>Parcours</dt><dd>{{ c.parcours | default: "[Rue 1 → Rue 2 → …]" }}</dd>
+      </dl>
+      <hr>
+      <p>Vous êtes un groupe, une fanfare ou une société et vous voulez défiler&#160;? Les inscriptions se font auprès du comité.</p>
+      <a class="ccwh-btn ccwh-btn-bordeaux" href="{{ '/corteges/' | relative_url }}#inscription-des-groupes">Inscrire mon groupe</a>
+    </div>
+    {%- if c.plan != "" and c.plan -%}
+      <img class="ccwh-plan" src="{{ c.plan | relative_url }}" alt="Plan du parcours du cortège">
+    {%- else -%}
+      <div class="ccwh-tuile ccwh-plan">{% include icone.html nom="carte" taille=40 %}<span>Plan du parcours (image ou carte à ajouter)</span></div>
+    {%- endif -%}
+  </div>
+</section>
+
+<section id="agenda" class="ccwh-conteneur ccwh-section">
+  <div class="ccwh-entete-section">
+    <div>
+      <span class="ccwh-surtitre-rouge">À ne pas manquer</span>
+      <h2>Agenda de la saison</h2>
+    </div>
+    <a href="{{ '/evenements/' | relative_url }}">Tout l’agenda →</a>
+  </div>
+  <div class="ccwh-grille-agenda">
+    {%- for e in a.agenda limit: 4 -%}
+    <article class="ccwh-carte ccwh-evenement">
+      <div class="ccwh-evenement-date"><strong>{{ e.jour }}</strong><span>{{ e.mois }}</span></div>
+      <div class="ccwh-evenement-corps">
+        {%- if e.exemple %}<span class="ccwh-exemple">Exemple</span>{% endif %}
+        <h3>{{ e.titre }}</h3>
+        <span class="ccwh-discret">{{ e.infos }}</span>
+      </div>
+    </article>
+    {%- endfor -%}
+  </div>
+</section>
+
+<section id="photos" class="ccwh-conteneur ccwh-section">
+  <div class="ccwh-entete-section">
+    <div>
+      <span class="ccwh-surtitre-rouge">Souvenirs</span>
+      <h2>En photos</h2>
+    </div>
+  </div>
+  <div class="ccwh-galerie">
+    {%- if a.photos and a.photos.size > 0 -%}
+      {%- for p in a.photos -%}
+        <figure><img src="{{ p.fichier | relative_url }}" alt="{{ p.legende | escape }}" loading="lazy"></figure>
+      {%- endfor -%}
+    {%- else -%}
+      {%- for i in (1..6) -%}
+        <div class="ccwh-tuile">{% include icone.html nom="photo" taille=32 %}<span>Photo à venir</span></div>
+      {%- endfor -%}
+    {%- endif -%}
+  </div>
+</section>
+
+<section id="actus" class="ccwh-conteneur ccwh-section">
+  <div class="ccwh-entete-section">
+    <div>
+      <span class="ccwh-surtitre-rouge">Du côté du comité</span>
+      <h2>Actualités</h2>
+    </div>
+  </div>
+  <div class="ccwh-grille-actus">
+    {%- for n in a.actus limit: 3 -%}
+    <article class="ccwh-carte">
+      <span class="ccwh-discret">{{ n.date }}{% if n.exemple %} · <strong class="ccwh-exemple-texte">Exemple</strong>{% endif %}</span>
+      <h3>{{ n.titre }}</h3>
+      <p>{{ n.texte }}</p>
+      {%- if n.lien != "" and n.lien %}<a href="{{ n.lien | relative_url }}">Lire la suite →</a>{% endif %}
+    </article>
+    {%- endfor -%}
+  </div>
+</section>
+
+<section class="ccwh-conteneur ccwh-section ccwh-duo">
+  <div id="rejoindre" class="ccwh-rejoindre ccwh-arlequin">
+    <h2>Envie de faire vivre le carnaval&#160;?</h2>
+    <p>Le comité se renouvelle et cherche des bénévoles motivés&#160;: montage des chars, sécurité du cortège, buvette, communication…</p>
+    <a class="ccwh-btn ccwh-btn-blanc" href="{{ '/comite/recrutement/' | relative_url }}">Je veux aider</a>
+  </div>
+  <div class="ccwh-encart-espace">
+    <span class="ccwh-icone-ronde">{% include icone.html nom="cadenas" taille=26 %}</span>
+    <h2>Espace comité</h2>
+    <p>Pour les membres&#160;: procès-verbaux, documents de travail, tâches et agenda interne.</p>
+    <a class="ccwh-btn ccwh-btn-bordeaux" href="{{ '/espace-comite/' | relative_url }}">Entrer</a>
+  </div>
+</section>
+
+{{ content }}
+</div>
+
+<script>
+// Compte à rebours jusqu'au prochain cortège (si une date est indiquée dans _data/accueil.yml)
+(function () {
+  var bloc = document.querySelector('.ccwh-decompte');
+  if (!bloc || !bloc.dataset.date) return;
+  var cible = new Date(bloc.dataset.date + 'T' + (bloc.dataset.heure || '14:00') + ':00');
+  if (isNaN(cible)) return;
+  function maj() {
+    var reste = Math.max(0, cible - new Date());
+    var min = Math.floor(reste / 60000);
+    bloc.querySelector('[data-unite="jours"]').textContent = Math.floor(min / 1440);
+    bloc.querySelector('[data-unite="heures"]').textContent = Math.floor(min / 60) % 24;
+    bloc.querySelector('[data-unite="minutes"]').textContent = min % 60;
+  }
+  maj();
+  setInterval(maj, 30000);
+})();
+</script>
