@@ -12,6 +12,7 @@
   3. les faire voter en assemblée générale (document 3) ;
   4. seulement ensuite, les appliquer.
 - **En parallèle :** préparer le recrutement (document 4) et le site (document 5).
+- **Projet à discuter :** un site unique, avec une partie publique pour les fans et un **espace membres** accessible par connexion, à la même adresse (étape 5).
 - **Notre situation :** le comité est une ASBL avec des statuts de 2022. Le document 1 les résume.
 - **Prudence :** les explications juridiques sont des repères, pas un avis d'avocat. Avant toute décision qui touche une personne, faire valider par quelqu'un de compétent.
 - **Les mots techniques** sont expliqués au fil du texte et dans le lexique à la fin.
@@ -46,7 +47,7 @@
 - 10 min : pause
 - 20 min : assemblée générale (document 3)
 - 20 min : recrutement, cahier des charges, contrats (document 4)
-- 10 min : site (document 5)
+- 20 min : site et projet d'espace membres (document 5)
 - 5 min : récapitulatif
 - **Si on manque de temps :** priorité aux documents 1, 2 et 3. Les documents 4 et 5 peuvent attendre la réunion suivante.
 
@@ -248,6 +249,24 @@
 - **Partie 5 :** mettre un nom en face de chaque publication prévue.
 
 **À retenir :** le PV de ce soir sera publié seulement après son approbation à la réunion suivante.
+
+**Projet à discuter : un site avec un espace membres**
+
+- **L'idée :** une seule adresse, avec deux parties :
+  - une **partie publique** pour les fans et le public : dates, cortèges, événements, photos ;
+  - un **espace membres** (on parle aussi d'**intranet**) accessible seulement après connexion : PV internes, documents de travail, contacts, planning des bénévoles.
+- **Comment ça marcherait (proposition) :**
+  - le contenu reste sur GitHub, comme aujourd'hui ;
+  - le site serait hébergé par un service gratuit (**Cloudflare Pages**), avec une protection (**Cloudflare Access**) sur la partie membres ;
+  - pour se connecter, un membre tape son adresse e-mail et reçoit un **code** : pas de mot de passe à retenir ;
+  - gratuit jusqu'à 50 personnes ;
+  - un **nom de domaine** propre (par exemple « carnaval-welkenraedt.be ») coûte environ 10 € par an.
+- **À décider ensemble :**
+  - ☐ on lance le projet ☐ on le reporte au ……/……/………… ☐ non ;
+  - nom de domaine souhaité : ……………………………………… (à vérifier s'il est libre) ;
+  - qui gère les accès (ajouter ou retirer un membre) : ……………………………… ;
+  - ce qui est public et ce qui est réservé aux membres (document 5, partie 7).
+- **Rien n'est mis en place avant votre décision.**
 
 ### Étape 6 – Conclure (5 minutes)
 
