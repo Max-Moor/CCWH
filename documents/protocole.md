@@ -6,36 +6,35 @@ permalink: /documents/protocole/
 | | |
 |---|---|
 | **Version** | 0.2 – projet à compléter |
-| **Approuvé le** | ……/……/………… par ☐ l'assemblée générale ☐ le comité |
+| **Approuvé le** | ……/……/………… : établi par le conseil d'administration, approuvé par l'assemblée générale (statuts, art. 28) |
 
 <div class="a-completer">
 <strong>Projet à compléter</strong> lors de la réunion du 10 décembre 2026, puis à faire voter (voir la convocation d'assemblée générale).
-Cocher une option ☐ ou remplir les pointillés pour chaque article. Si le comité est une ASBL, ce règlement doit respecter ses statuts :
-en cas de contradiction, ce sont les statuts qui s'appliquent.
+Cocher une option ☐ ou remplir les pointillés pour chaque article. Le comité est une ASBL (n° 0564.911.073) : ce règlement complète ses
+statuts du 2 septembre 2022 (publiés au Moniteur belge le 24 novembre 2022) et ne peut pas les contredire. Les renvois « statuts, art. … » indiquent l'article concerné.
 </div>
 
 ## Titre I – Dispositions générales
 
-**Article 1 – Objet.** Le présent règlement fixe le fonctionnement interne du Comité du Carnaval de Welkenraedt (ci-après « le comité ») : rôles, réunions, votes, admission, inactivité et exclusion des membres.
+**Article 1 – Objet.** Le présent règlement fixe le fonctionnement interne de l'ASBL Comité du Carnaval de Welkenraedt - Herbesthal (ci-après « le comité ») : rôles, réunions, votes, admission, inactivité et exclusion des membres.
 
-**Article 2 – Rang.** ☐ Le comité est une ASBL : le règlement complète ses statuts et ne peut y déroger. ☐ Le comité est une association de fait : le règlement est la règle commune acceptée par chaque membre.
+**Article 2 – Rang.** Le règlement complète les statuts de l'ASBL et ne peut y déroger. En cas de contradiction, les statuts et la loi (Code des sociétés et des associations) s'appliquent.
 
 **Article 3 – Acceptation.** Chaque membre reçoit un exemplaire du règlement et signe l'engagement de membre (voir les [contrats]({{ '/documents/contrats/' | relative_url }})).
 
 ## Titre II – Membres
 
-**Article 4 – Catégories de membres.**
+**Article 4 – Membres et bénévoles.**
 
-- ☐ Membres effectifs : droit de vote, participation aux réunions et aux pôles.
-- ☐ Membres adhérents / bénévoles : aident aux événements, sans droit de vote.
+- Les **membres effectifs** sont admis selon les statuts (art. 5 et 6). Ils ont le droit de vote à l'assemblée générale et participent aux réunions et aux pôles.
+- ☐ Le comité peut aussi s'appuyer sur des **bénévoles**, qui aident aux événements sans être membres de l'ASBL et sans droit de vote.
 - ☐ Autre : …………………………………………………………
 
-**Article 5 – Admission.**
+**Article 5 – Admission.** La procédure est celle des statuts (art. 6) : candidature écrite et motivée au conseil d'administration, agrément par l'assemblée générale, 250 € d'admission (art. 9). En pratique :
 
-- Conditions : âge minimum ………… ans ; ☐ domicile ou attache à Welkenraedt ☐ parrainage par un membre ☐ autre : ……………………
-- Candidature adressée à : ☐ le/la secrétaire ☐ le bureau ☐ autre : ……………………
-- Période d'essai : ………… réunions / ………… mois.
-- Admission définitive décidée par ☐ le comité ☐ l'assemblée générale, à la majorité de ………… .
+- Avant sa candidature, le candidat ☐ participe à ………… réunions ou activités comme bénévole ☐ est présenté par un membre effectif (parrain/marraine) ☐ ……………………
+- Âge minimum conseillé : ………… ans.
+- Le/la secrétaire aide le candidat à rédiger sa lettre et l'inscrit à l'ordre du jour de l'assemblée générale suivante.
 
 **Article 6 – Engagements des membres.** Chaque membre s'engage à :
 
@@ -49,9 +48,9 @@ en cas de contradiction, ce sont les statuts qui s'appliquent.
 
 ## Titre III – Rôles
 
-**Article 8 – Bureau.**
+**Article 8 – Bureau.** Le conseil d'administration, nommé par l'assemblée générale, désigne parmi ses membres le/la président·e et, s'il le souhaite, le/la vice-président·e, le/la trésorier·ère et le/la secrétaire (statuts, art. 11).
 
-| Rôle | Missions principales | Élu·e le |
+| Rôle | Missions principales | Désigné·e le |
 |---|---|---|
 | Président·e | Préside les réunions, représente le comité, veille au respect du règlement | |
 | Vice-président·e | Remplace le/la président·e, ………………………… | |
@@ -61,7 +60,7 @@ en cas de contradiction, ce sont les statuts qui s'appliquent.
 
 **Article 9 – Pôles.** Le comité s'organise en pôles, chacun avec un·e responsable : ☐ Cortèges ☐ Événements ☐ Communication et site ☐ Partenariats et sponsors ☐ Logistique ☐ ……………………
 
-**Article 10 – Mandats.** Les membres du bureau sont élus pour ………… an(s) par ☐ l'assemblée générale ☐ le comité. Mandat renouvelable ☐ sans limite ☐ ………… fois. Un même membre ☐ peut ☐ ne peut pas cumuler deux rôles du bureau.
+**Article 10 – Mandats.** L'assemblée générale nomme les administrateurs pour ………… an(s) (statuts, art. 10 : à défaut, durée indéterminée). Les fonctions du bureau sont attribuées par le conseil d'administration pour ………… an(s). Mandat renouvelable ☐ sans limite ☐ ………… fois. Un même membre ☐ peut ☐ ne peut pas cumuler deux rôles du bureau.
 
 ## Titre IV – Réunions
 
@@ -103,16 +102,16 @@ en cas de contradiction, ce sont les statuts qui s'appliquent.
 1. **Rappel** écrit envoyé par le/la secrétaire dès ………… absences non justifiées.
 2. **Entretien** avec un membre du bureau, pour comprendre la situation et proposer une solution (pause, changement de rôle, statut de bénévole…).
 3. **Constat d'inactivité** acté au PV lorsque le critère de l'article 22 est atteint. Le membre en est informé par écrit.
-4. **Proposition d'exclusion** inscrite à l'ordre du jour de ☐ l'assemblée générale (obligatoire si le comité est une ASBL) ☐ la réunion du comité. Le membre est convoqué au moins ………… jours avant et peut s'expliquer, par écrit ou oralement.
-5. **Vote** à la majorité de ☐ deux tiers ☐ ………… des voix des membres présents ou représentés. La décision est notifiée par écrit.
+4. **Proposition d'exclusion** par le conseil d'administration ou par un membre effectif, inscrite dans la convocation de l'assemblée générale (statuts, art. 8). Le membre est convoqué comme tous les membres et peut s'expliquer, par écrit ou oralement, avant le vote.
+5. **Vote** de l'assemblée générale, seule compétente, aux conditions de quorum et de majorité requises pour modifier les statuts (statuts, art. 8 §2). Le conseil d'administration notifie la décision dans les 15 jours.
 
-**Article 24 – Faute grave.** En cas de faute grave (comportement dangereux, détournement de fonds, atteinte grave à l'image du comité…), le bureau peut suspendre le membre à titre provisoire en attendant la décision prévue à l'article 23, point 5.
+**Article 24 – Faute grave.** En cas de faute grave (comportement dangereux, détournement de fonds, atteinte grave à l'image du comité…), le conseil d'administration peut proposer directement l'exclusion à l'assemblée générale, sans attendre les étapes 1 à 3 de l'article 23. ☐ En attendant, la personne est écartée des activités et des accès du comité (à faire valider).
 
 **Article 25 – Effets du départ.** Tout membre qui quitte le comité (démission ou exclusion) restitue dans les ………… jours les clés, le matériel, les documents et les accès (comptes bancaires, réseaux sociaux, site, boîtes e-mail). Il n'a aucun droit sur les biens ou l'argent du comité.
 
 ## Titre VII – Finances
 
-**Article 26.** Toute dépense de plus de ………… € est approuvée au préalable par ☐ le bureau ☐ le comité. Au-delà de ………… €, ☐ deux signatures sont requises. Le/la trésorier·ère présente l'état des comptes ☐ à chaque réunion ☐ chaque trimestre ☐ ……………, et les comptes de la saison au plus tard le …………
+**Article 26.** Toute dépense de plus de ………… € est approuvée au préalable par ☐ le bureau ☐ le conseil d'administration. Les contrats engageant l'ASBL sont signés par le/la président·e et un autre administrateur (statuts, art. 15). Au-delà de ………… €, ☐ deux signatures sont requises sur le compte bancaire. Le/la trésorier·ère présente l'état des comptes ☐ à chaque réunion ☐ chaque trimestre ☐ ……………, et les comptes de la saison au plus tard le …………
 
 ## Titre VIII – Communication et données personnelles
 
@@ -120,10 +119,10 @@ en cas de contradiction, ce sont les statuts qui s'appliquent.
 
 ## Titre IX – Dispositions finales
 
-**Article 28 – Modification.** Le règlement peut être modifié par ☐ l'assemblée générale ☐ le comité, à la majorité de …………, sur proposition inscrite à l'ordre du jour.
+**Article 28 – Modification.** Le règlement peut être modifié par l'assemblée générale, à la majorité simple des membres effectifs présents ou représentés (statuts, art. 28), sur proposition inscrite à l'ordre du jour.
 
 **Article 29 – Entrée en vigueur.** Le règlement entre en vigueur le ……/……/………… . Il est publié sur le site du comité.
 
 ---
 
-*Approuvé le ……/……/………… par ………………………… · Pour le comité : (nom, rôle, signature) ………………………………*
+*Établi par le conseil d'administration le ……/……/………… et approuvé par l'assemblée générale le ……/……/………… · Pour l'ASBL : (nom, rôle, signature) ………………………………*
