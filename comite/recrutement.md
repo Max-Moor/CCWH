@@ -3,7 +3,7 @@ title: Rejoindre le comité
 permalink: /comite/recrutement/
 ---
 
-Le comité se renouvelle et cherche des personnes motivées pour faire vivre le carnaval de Welkenraedt.
+Le comité se renouvelle et cherche des personnes motivées pour faire vivre le carnaval de Welkenraedt-Herbesthal.
 
 ## Ce que nous recherchons
 

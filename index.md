@@ -3,7 +3,7 @@ layout: home
 title: Accueil
 ---
 
-Bienvenue sur le site du **Comité du Carnaval de Welkenraedt (CCWH)**.
+Bienvenue sur le site du **Comité du Carnaval Welkenraedt-Herbesthal (CCWH)**.
 
 Ce site rassemble, en accès libre et permanent, toutes les informations du comité :
 

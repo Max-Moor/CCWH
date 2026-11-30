@@ -3,7 +3,7 @@ title: Le comité
 permalink: /comite/
 ---
 
-Qui fait quoi au sein du Comité du Carnaval de Welkenraedt.
+Qui fait quoi au sein du Comité du Carnaval Welkenraedt-Herbesthal.
 
 <div class="a-completer">
 <strong>À compléter :</strong> une ligne par membre. N'indiquer que les informations que chaque membre accepte de rendre publiques.
