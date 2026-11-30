@@ -14,8 +14,9 @@ seuls les <em>modèles vierges</em> ont leur place sur ce site public.
 | Contrat | Pour qui | Version | Approuvé le |
 |---------|----------|---------|-------------|
 | Engagement de membre du comité | Membres du comité | [À compléter] | [JJ/MM/AAAA] |
-| Convention de participation au cortège | Groupes et sociétés | [À compléter] | [JJ/MM/AAAA] |
-| Contrat de prestation | Fanfares, DJ, animateurs, fournisseurs | [À compléter] | [JJ/MM/AAAA] |
+| [Convention de participation au cortège]({{ '/documents/contrats/participation-cortege/' | relative_url }}) | Chars, groupes et sociétés | 0.1 – projet | [JJ/MM/AAAA] |
+| [Contrat de prestation]({{ '/documents/contrats/prestation-musicale/' | relative_url }}) | Fanfares, groupes, DJ, animateurs | 0.1 – projet | [JJ/MM/AAAA] |
+| [Contrat de fourniture]({{ '/documents/contrats/fournisseur/' | relative_url }}) | Fournisseurs : matériel, boissons, sono, location | 0.1 – projet | [JJ/MM/AAAA] |
 | Convention de sponsoring | Sponsors et partenaires | [À compléter] | [JJ/MM/AAAA] |
 | Convention de mise à disposition | Salles, matériel, terrains | [À compléter] | [JJ/MM/AAAA] |
 
