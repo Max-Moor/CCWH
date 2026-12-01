@@ -281,3 +281,78 @@
   lieu: ""
   organisateur: ""
   infos: "Heure et lieu à venir"
+
+- date: 2027-01-03
+  heure: "11:00"
+  fin: "18:00"
+  titre: "Frühschoppen"
+  lieu: "Aachener Straße 221, Eupen"
+  organisateur: "Prinzengarde Eupen"
+
+- date: 2027-01-08
+  heure: "19:45"
+  titre: "40e Karnavalszitting"
+  lieu: "Dorpshuis, Gieveldstraat 2, Teuven (Fourons)"
+  organisateur: "KV Böschuule Teuven"
+  infos: "Accueil à 19h45, début à 20h11"
+
+- date: 2027-01-09
+  heure: "20:00"
+  titre: "Intronisation à Borgloon"
+  lieu: "Borgloon"
+  organisateur: ""
+
+- date: 2027-01-10
+  heure: "12:00"
+  titre: "Réception du 5e Prince Carnaval de Verviers"
+  lieu: "Salle des fêtes de l'Athénée Royal Thil Lorrain, Rue Emmanuel Keschtgès, 4800 Verviers"
+  organisateur: "Comité Carnaval de Verviers"
+
+- date: 2027-01-16
+  heure: "18:00"
+  titre: "Kappensitzung Till Eulenspiegel"
+  lieu: "Hubertushalle, Rue de Limbourg 280, 4710 Lontzen"
+  organisateur: "Till Eulenspiegel"
+  infos: "Portes à 18h, programme à 19h30"
+
+- date: 2027-01-23
+  heure: "11:00"
+  titre: "Rencontre des Princes « Glanz trifft Tanz »"
+  lieu: "Centre polyvalent, Herbesthal"
+  organisateur: "KKKH Herbesthal"
+  infos: "Entrée gratuite"
+
+- date: 2027-01-24
+  heure: "11:00"
+  titre: "Proclamation du Petit Prince de WeHeLo 2027/2028"
+  lieu: "Centre polyvalent, Herbesthal"
+  organisateur: "KKKH Herbesthal"
+
+- date: 2027-02-02
+  heure: "18:15"
+  fin: "22:15"
+  titre: "Quiz du carnaval"
+  lieu: "Vedia"
+  organisateur: "Vedia"
+  infos: "Le prince et 5 accompagnateurs"
+
+- date: 2027-02-03
+  heure: ""
+  titre: "Visite au Home Regina"
+  lieu: ""
+  organisateur: ""
+  infos: "Horaire à venir"
+
+- date: 2027-02-03
+  heure: ""
+  titre: "Visite au Home de Membach"
+  lieu: "Membach"
+  organisateur: ""
+  infos: "Horaire à venir"
+
+- date: 2027-02-05
+  heure: ""
+  titre: "Tournée des écoles et du home"
+  lieu: ""
+  organisateur: ""
+  infos: "Horaire à venir"
