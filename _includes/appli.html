@@ -5,7 +5,12 @@
 <script>
   if ("serviceWorker" in navigator) {
     window.addEventListener("load", function () {
-      navigator.serviceWorker.register({{ "/sw.js" | relative_url | jsonify }}, { scope: {{ "/" | relative_url | jsonify }} }).catch(function () {});
+      // On n'enregistre sw.js que s'il n'y en a pas encore. OneSignal l'enregistre
+      // lui-même avec l'App ID dans l'adresse : il ne faut pas l'écraser,
+      // sinon les notifications n'arrivent pas.
+      navigator.serviceWorker.getRegistration({{ "/" | relative_url | jsonify }}).then(function (reg) {
+        if (!reg) navigator.serviceWorker.register({{ "/sw.js" | relative_url | jsonify }}, { scope: {{ "/" | relative_url | jsonify }} });
+      }).catch(function () {});
     });
   }
   // Android / ordinateur : le navigateur propose l'installation, on la garde pour le bouton.
