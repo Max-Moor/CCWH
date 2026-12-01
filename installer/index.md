@@ -9,7 +9,7 @@ sur l'**espace comité**.
 
 <p class="ccwh-deja-installee">✅ Vous utilisez déjà l'appli. Rien d'autre à faire.</p>
 
-<button class="ccwh-btn ccwh-btn-installer" type="button" data-ccwh-installer hidden>
+<button class="ccwh-btn ccwh-btn-bordeaux ccwh-btn-installer" type="button" data-ccwh-installer hidden>
   Installer l'appli maintenant
 </button>
 

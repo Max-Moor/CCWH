@@ -10,6 +10,12 @@ permalink: /sw.js
 // Appli CCWH – fonctionnement hors ligne de base.
 // Pages : réseau d'abord, copie en cache si pas de réseau.
 // Images, styles : copie en cache d'abord, rafraîchie en arrière-plan.
+{%- if site.onesignal.app_id != "" and site.onesignal.app_id %}
+// Notifications push : on ajoute le code de OneSignal à NOTRE service worker
+// (un seul service worker pour tout le site, sur /CCWH/).
+// Si OneSignal ne répond pas, le mode hors ligne continue de marcher.
+try { importScripts("https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.sw.js"); } catch (e) {}
+{%- endif %}
 const VERSION = "ccwh-{{ site.time | date: '%Y%m%d%H%M%S' }}";
 const BASE = {{ "/" | relative_url | jsonify }};
 const PAGE_HORS_LIGNE = {{ "/hors-ligne/" | relative_url | jsonify }};

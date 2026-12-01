@@ -40,6 +40,12 @@ appli:
   couleur: "#812731"
   fond: "#812731"
 
+# Notifications push (OneSignal, offre gratuite)
+# Coller ici l'App ID trouvé sur onesignal.com : Settings > Keys & IDs.
+# Tant que c'est vide, le bouton « Activer les notifications » reste caché.
+onesignal:
+  app_id: ""   # [À compléter] exemple : "12345678-abcd-...."
+
 # Les procès-verbaux sont rangés dans le dossier _pv
 collections:
   pv:

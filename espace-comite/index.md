@@ -15,5 +15,6 @@ noindex: true
     <strong>Mettez l’espace comité sur votre téléphone</strong>
     <span>Gratuit, sans store, et lisible même sans réseau.</span>
   </div>
-  <a class="ccwh-btn" href="{{ '/installer/' | relative_url }}">Installer l’appli</a>
+  <a class="ccwh-btn ccwh-btn-bordeaux" href="{{ '/installer/' | relative_url }}">Installer l’appli</a>
 </aside>
+{% include notifications.html %}

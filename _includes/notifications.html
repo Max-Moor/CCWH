@@ -1,0 +1,66 @@
+{%- comment -%}
+  Encart « Activer les notifications » (espace comité).
+  Caché tant que l'App ID OneSignal n'est pas rempli dans _config.yml.
+{%- endcomment -%}
+{%- if site.onesignal.app_id != "" and site.onesignal.app_id -%}
+<aside class="ccwh-encart-appli ccwh-encart-notifs" id="ccwh-notifs">
+  {% include icone.html nom="cloche" taille=28 %}
+  <div>
+    <strong>Notifications du comité</strong>
+    <span data-notifs-texte>Recevez un message sur votre téléphone pour les réunions, PV et cortèges.</span>
+  </div>
+  <button class="ccwh-btn ccwh-btn-bordeaux" type="button" data-notifs-bouton>Activer les notifications</button>
+  <a class="ccwh-btn ccwh-btn-bordeaux" href="{{ '/installer/' | relative_url }}" data-notifs-installer hidden>Installer l’appli d’abord</a>
+</aside>
+<script>
+  (function () {
+    var boite = document.getElementById("ccwh-notifs");
+    var texte = boite.querySelector("[data-notifs-texte]");
+    var bouton = boite.querySelector("[data-notifs-bouton]");
+    var installer = boite.querySelector("[data-notifs-installer]");
+    var ios = /iPhone|iPad|iPod/.test(navigator.userAgent) ||
+      (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+    var installee = window.matchMedia("(display-mode: standalone)").matches || navigator.standalone === true;
+
+    // Sur iPhone, Apple n'autorise les notifications que dans l'appli installée.
+    if (ios && !installee) {
+      texte.textContent = "Sur iPhone, installez d’abord l’appli sur l’écran d’accueil, puis ouvrez-la et revenez ici.";
+      bouton.hidden = true; installer.hidden = false;
+      return;
+    }
+
+    function etat(OneSignal) {
+      if (!OneSignal.Notifications.isPushSupported()) {
+        texte.textContent = "Ce navigateur ne permet pas les notifications. Essayez Chrome (Android) ou l’appli installée (iPhone).";
+        bouton.hidden = true; return;
+      }
+      if (OneSignal.Notifications.permissionNative === "denied") {
+        texte.textContent = "Les notifications sont bloquées. Autorisez-les dans les réglages du téléphone pour ce site.";
+        bouton.hidden = true; return;
+      }
+      if (OneSignal.Notifications.permission && OneSignal.User.PushSubscription.optedIn) {
+        texte.textContent = "✅ Notifications activées sur cet appareil.";
+        bouton.hidden = true; return;
+      }
+      bouton.hidden = false;
+    }
+
+    function pret() {
+      var OneSignal = window.ccwhOneSignal;
+      etat(OneSignal);
+      OneSignal.Notifications.addEventListener("permissionChange", function () { etat(OneSignal); });
+      OneSignal.User.PushSubscription.addEventListener("change", function () { etat(OneSignal); });
+      bouton.addEventListener("click", async function () {
+        bouton.disabled = true;
+        try {
+          await OneSignal.Notifications.requestPermission();
+          await OneSignal.User.PushSubscription.optIn();
+        } catch (e) {}
+        bouton.disabled = false;
+        etat(OneSignal);
+      });
+    }
+    if (window.ccwhOneSignal) pret(); else document.addEventListener("ccwh-notifs-pret", pret);
+  })();
+</script>
+{%- endif -%}
