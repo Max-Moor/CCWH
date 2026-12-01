@@ -78,18 +78,38 @@ layout: base
     </div>
     <a href="{{ '/evenements/' | relative_url }}">Tout l’agenda →</a>
   </div>
-  <div class="ccwh-grille-agenda">
-    {%- for e in a.agenda limit: 4 -%}
-    <article class="ccwh-carte ccwh-evenement">
-      <div class="ccwh-evenement-date"><strong>{{ e.jour }}</strong><span>{{ e.mois }}</span></div>
+  <div class="ccwh-grille-agenda" id="agenda-accueil">
+    {%- comment -%} Les événements viennent de _data/agenda.yml (les 4 prochains). {%- endcomment -%}
+    {%- assign mois = "janv.,févr.,mars,avr.,mai,juin,juil.,août,sept.,oct.,nov.,déc." | split: "," -%}
+    {%- assign aujourdhui = site.time | date: "%Y-%m-%d" -%}
+    {%- assign tous = site.data.agenda | sort: "date" -%}
+    {%- assign n = 0 -%}
+    {%- for e in tous -%}
+    {%- assign d = e.date | date: "%Y-%m-%d" -%}
+    {%- if d >= aujourdhui and n < 8 -%}
+    {%- assign n = n | plus: 1 -%}
+    {%- assign m = e.date | date: "%-m" | minus: 1 -%}
+    <article class="ccwh-carte ccwh-evenement" data-date="{{ d }}"{% if n > 4 %} hidden{% endif %}>
+      <div class="ccwh-evenement-date"><strong>{{ e.date | date: "%-d" }}</strong><span>{{ mois[m] }}</span></div>
       <div class="ccwh-evenement-corps">
-        {%- if e.exemple %}<span class="ccwh-exemple">Exemple</span>{% endif %}
         <h3>{{ e.titre }}</h3>
-        <span class="ccwh-discret">{{ e.infos }}</span>
+        <span class="ccwh-discret">{% if e.heure != "" and e.heure %}{{ e.heure | replace: ":", "h" }}{% else %}Heure à confirmer{% endif %}{% if e.lieu != "" and e.lieu %} · {{ e.lieu }}{% endif %}</span>
       </div>
     </article>
+    {%- endif -%}
     {%- endfor -%}
   </div>
+  <script>
+  // Cache les événements déjà passés et garde les 4 suivants.
+  (function () {
+    var t = new Date(), auj = t.getFullYear() + '-' + ('0' + (t.getMonth() + 1)).slice(-2) + '-' + ('0' + t.getDate()).slice(-2), n = 0;
+    document.querySelectorAll('#agenda-accueil [data-date]').forEach(function (c) {
+      var garder = c.dataset.date >= auj && n < 4;
+      if (garder) n++;
+      c.hidden = !garder;
+    });
+  })();
+  </script>
 </section>
 
 <section id="photos" class="ccwh-conteneur ccwh-section">

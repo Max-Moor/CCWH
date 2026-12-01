@@ -1,0 +1,30 @@
+{%- comment -%}
+  Une ligne de l'agenda. Utilisation : {% include agenda-ligne.html e=evenement %}
+  Les données viennent de _data/agenda.yml.
+{%- endcomment -%}
+{%- assign e = include.e -%}
+{%- assign mois = "janv.,févr.,mars,avr.,mai,juin,juil.,août,sept.,oct.,nov.,déc." | split: "," -%}
+{%- assign jours = "dim.,lun.,mar.,mer.,jeu.,ven.,sam." | split: "," -%}
+{%- assign m = e.date | date: "%-m" | minus: 1 -%}
+{%- assign j = e.date | date: "%w" | plus: 0 -%}
+<li class="ccwh-agenda-ligne" data-date="{{ e.date | date: '%Y-%m-%d' }}">
+  <div class="ccwh-agenda-jour">
+    <span>{{ jours[j] }}</span>
+    <strong>{{ e.date | date: "%-d" }}</strong>
+    <span>{{ mois[m] }} {{ e.date | date: "%Y" }}</span>
+  </div>
+  <div class="ccwh-agenda-corps">
+    <h3>{{ e.titre }}</h3>
+    <ul class="ccwh-infos-agenda">
+      <li>{% include icone.html nom="horloge" %}
+        {%- if e.heure != "" and e.heure %} {{ e.heure | replace: ":", "h" }}{% if e.fin != "" and e.fin %} – {{ e.fin | replace: ":", "h" }}{% endif %}{% else %} Heure à confirmer{% endif %}</li>
+      {%- if e.lieu != "" and e.lieu %}
+      <li>{% include icone.html nom="lieu" %} {{ e.lieu }}</li>
+      {%- endif %}
+      {%- if e.organisateur != "" and e.organisateur %}
+      <li>{% include icone.html nom="membres" %} {{ e.organisateur }}</li>
+      {%- endif %}
+    </ul>
+    {%- if e.infos != "" and e.infos %}<p class="ccwh-discret">{{ e.infos }}</p>{% endif %}
+  </div>
+</li>

@@ -18,29 +18,9 @@ prochain_cortege:
   parcours: ""        # par exemple "Rue 1 → Rue 2 → Rue 3"
   plan: ""            # image du parcours, par exemple /assets/images/parcours.jpg
 
-# ----- Agenda de la saison (4 cartes maximum sur l'accueil) -----
-# exemple: true affiche un badge jaune « Exemple ». Supprimer cette ligne pour un vrai événement.
-agenda:
-  - jour: "JJ"
-    mois: "Mois"
-    titre: "Proclamation du Prince"
-    infos: "[HH:MM] · [lieu]"
-    exemple: true
-  - jour: "JJ"
-    mois: "Mois"
-    titre: "Bal du carnaval"
-    infos: "[HH:MM] · [lieu]"
-    exemple: true
-  - jour: "JJ"
-    mois: "Mois"
-    titre: "Grand cortège"
-    infos: "[HH:MM] · [lieu]"
-    exemple: true
-  - jour: "JJ"
-    mois: "Mois"
-    titre: "Soirée de clôture"
-    infos: "[HH:MM] · [lieu]"
-    exemple: true
+# ----- Agenda de la saison -----
+# Les événements de l'accueil (les 4 prochains) viennent maintenant du fichier
+# _data/agenda.yml, le même que la page Agenda. C'est là qu'il faut les modifier.
 
 # ----- Photos -----
 # Envoyer les photos dans le dossier assets/images/photos/, puis ajouter une ligne par photo :
