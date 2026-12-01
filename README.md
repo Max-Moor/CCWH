@@ -24,7 +24,8 @@ tout seul en 1 à 2 minutes.
 | `_modeles/0-…` à `5-…` | Documents de travail internes de la refonte (guide de réunion, statut juridique, convocation d'AG, recrutement, plan de publication) – non publiés | — |
 | `documents/contrats/` | Modèles vierges de contrats (fourniture, prestation, participation au cortège) | `/documents/contrats/…/` |
 | `corteges/index.md` | Informations sur les cortèges | `/corteges/` |
-| `evenements/index.md` | Calendrier des événements | `/evenements/` |
+| `_data/agenda.yml` | **Agenda des sorties et événements** (une ligne par événement). Alimente la page Agenda, l'accueil et le fichier `.ics` | `/evenements/`, `/agenda.ics` |
+| `evenements/index.md` | Page Agenda (se remplit toute seule, rien à modifier) | `/evenements/` |
 | `documents/` | Protocole, cahier des charges, contrats | `/documents/` |
 | `comite/` | Membres, rôles, recrutement | `/comite/` |
 | `_config.yml` | Réglages du site (titre, menu…) | — |
@@ -39,8 +40,11 @@ un encadré jaune « À compléter » sur le site. Une fois une section remplie,
 
 Tout le contenu de ces deux pages est rangé dans deux fichiers faciles à lire :
 
+- `_data/agenda.yml` : les événements de l'agenda. Les passés sont rangés à part automatiquement,
+  et le fichier `/agenda.ics` (à importer dans Google Agenda ou un téléphone) se met à jour tout seul.
+  Ce fichier est public : jamais d'e-mail, de téléphone ni d'IBAN ;
 - `_data/accueil.yml` : nom et date du prochain cortège (la date active le compte à rebours),
-  événements de l'agenda, photos, actualités, adresses de contact ;
+  photos, actualités, adresses de contact ;
 - `_data/espace_comite.yml` : prochaine réunion, tâches, agenda interne, qui fait quoi.
 
 Ouvrir le fichier sur github.com, cliquer sur le crayon ✏️, changer le texte **entre guillemets**,

@@ -1,0 +1,174 @@
+# ------------------------------------------------------------------
+# AGENDA DES SORTIES ET ÉVÉNEMENTS (page /evenements/, accueil, fichier agenda.ics)
+# ------------------------------------------------------------------
+# Une ligne « - date: » par événement. L'ordre n'a pas d'importance :
+# le site trie tout seul et range automatiquement les événements passés à part.
+#
+#   date:        AAAA-MM-JJ (obligatoire), par exemple 2027-01-09
+#   heure:       HH:MM. Laisser "" si l'heure n'est pas connue (= toute la journée)
+#   fin:         HH:MM (facultatif). Si la fin est après minuit, mettre par exemple "01:00"
+#   titre:       nom de l'événement
+#   lieu:        salle et adresse
+#   organisateur: la société ou le comité qui invite
+#   infos:       une courte remarque publique (facultatif)
+#
+# ⚠️ Ce fichier est PUBLIC : jamais d'e-mail, de téléphone, d'IBAN ni de délai interne ici.
+
+- date: 2026-10-10
+  heure: "18:00"
+  titre: "Ouverture de session de Verviers"
+  lieu: "Salle des fêtes de l'Athénée Royal Thil Lorrain, Verviers"
+  organisateur: "Comité Carnaval de Verviers"
+
+- date: 2026-10-23
+  heure: "18:00"
+  titre: "Souper tombola de la future petite Team WeHeLo"
+  lieu: "Salle du secondaire Saint-Joseph, Welkenraedt"
+  organisateur: "Petite Team WeHeLo"
+
+- date: 2026-11-08
+  heure: "10:30"
+  titre: "Réception du Jubelprinzengespann KeNeHeMo"
+  lieu: "Patronage, La Calamine (Kelmis)"
+  organisateur: "Prinzengespann KeNeHeMo"
+  infos: "Début à 11h11"
+
+- date: 2026-11-15
+  heure: "13:11"
+  titre: "Ouverture de saison des Karnevalsfreunde Herbesthal"
+  lieu: "Hubertushalle, Rue de Limbourg 280, 4710 Lontzen"
+  organisateur: "KG Karnevalsfreunde Herbesthal"
+  infos: "Entrée gratuite"
+
+- date: 2026-11-20
+  heure: "20:00"
+  titre: "11e soirée carnavalesque de Next Generation"
+  lieu: "Salle culturelle de Gemmenich"
+  organisateur: "Next Generation Plombières"
+
+- date: 2026-11-27
+  heure: "19:30"
+  titre: "Karnevalistischer Dämmerschoppen"
+  lieu: "Dorfhaus « zur Linde », Hergenrath"
+  organisateur: "Kelmiser Karnevals Komitee"
+
+- date: 2026-11-28
+  heure: "11:00"
+  fin: "18:00"
+  titre: "Réception du nouveau Team WeHeLo"
+  lieu: "Saint-Joseph Secondaire, Welkenraedt"
+  organisateur: "Team WeHeLo"
+  infos: "Entrée à 11h11"
+
+- date: 2026-11-28
+  heure: "20:30"
+  titre: "Groeët Voerens Carnavalsbal"
+  lieu: "Dorpshuis, Gieveldstraat 1, Teuven (Fourons)"
+  organisateur: "Les quatre sociétés carnavalesques des Fourons"
+
+- date: 2026-12-05
+  heure: "20:00"
+  titre: "Mini-Sitzung"
+  lieu: "Café Kerff (Wilma Tychon)"
+  organisateur: "Café Kerff"
+
+- date: 2026-12-12
+  heure: "13:11"
+  fin: "15:30"
+  titre: "Réception de la Herzensprinzessin Rebecca"
+  lieu: "Dorfhaus Eynatten, Lichtenbuscherstrasse 25, 4731 Eynatten"
+  organisateur: "Gemeinsam für den Herzensprinz"
+
+- date: 2026-12-12
+  heure: "19:00"
+  titre: "Abdication interne du petit team princier WeHeLo"
+  lieu: "Hubertushalle, Rue de Limbourg 280, 4710 Lontzen"
+  organisateur: "Petit team princier WeHeLo"
+
+- date: 2027-01-09
+  heure: "19:00"
+  titre: "Intronisation du 5e Prince Carnaval de Verviers"
+  lieu: "Salle des fêtes de l'Athénée Royal Thil Lorrain, Rue Emmanuel Keschtgès, 4800 Verviers"
+  organisateur: "Comité Carnaval de Verviers"
+
+- date: 2027-01-15
+  heure: "19:30"
+  titre: "Bal des Générations Princières"
+  lieu: "Salle d'Elsaute, Rue du Père Nicolas Hardy 2, 4890 Thimister-Clermont"
+  organisateur: "Team Princier Mont-Dison"
+  infos: "Portes à 18h30 · entrée gratuite"
+
+- date: 2027-01-23
+  heure: "18:00"
+  titre: "Souper annuel du CC Zeed"
+  lieu: "École Saint-Joseph Secondaire, Welkenraedt"
+  organisateur: "CC Zeed"
+  infos: "Blind test à 20h30"
+
+- date: 2027-01-28
+  heure: "18:30"
+  titre: "4e soirée carnavalesque de Baelen"
+  lieu: "Centre culturel et sportif de Baelen"
+  organisateur: "Commune de Baelen"
+  infos: "Entrée gratuite · avec le prince et la suite de WeHeLo"
+
+- date: 2027-01-29
+  heure: "20:00"
+  titre: "Altweiberball"
+  lieu: "Sportzentrum, Rue du Patronage 53, 4720 La Calamine"
+  organisateur: "Altweiberkomitee (AWK) Kelmis"
+  infos: "Entrée gratuite"
+
+- date: 2027-01-30
+  heure: "19:45"
+  fin: "01:00"
+  titre: "Kappensitzung"
+  lieu: "Sporthalle Gemmenich, rue César Franck"
+  organisateur: "Royal Cercle les 21"
+
+- date: 2027-01-31
+  heure: "13:11"
+  titre: "Prinzenempfang Raeren"
+  lieu: "Bergscheider Hof, Raeren"
+  organisateur: "Prinzengespanne de Raeren"
+
+- date: 2027-02-05
+  heure: "11:00"
+  fin: "12:00"
+  titre: "Journée carnavalesque à l'école"
+  lieu: "Gymnase, Chemin des Écoliers 1, 4841 Henri-Chapelle"
+  organisateur: "École communale d'Henri-Chapelle"
+
+- date: 2027-02-05
+  heure: "20:00"
+  titre: "Soirée après le Jeudi des femmes"
+  lieu: "Buvette du Royal Football Club Welkenraedt, Rue Saint Paul 60a, 4840 Welkenraedt"
+  organisateur: "Buvette du RFC Welkenraedt"
+
+- date: 2027-02-08
+  heure: ""
+  titre: "Souper pâtes Benoît"
+  lieu: ""
+  organisateur: ""
+  infos: "Heure et lieu à venir"
+
+- date: 2027-02-08
+  heure: ""
+  titre: "Souper pâtes du CC Zeed"
+  lieu: ""
+  organisateur: "CC Zeed"
+  infos: "Heure et lieu à venir"
+
+- date: 2027-02-13
+  heure: "14:11"
+  titre: "Après-midi carnavalesque « Gemeinsam für den Herzensprinz »"
+  lieu: "Patronage, La Calamine (Kelmis)"
+  organisateur: "Verkehrsverein Kelmis"
+  infos: "Entrée avec la Gönnerkarte (5 €)"
+
+- date: 2027-03-05
+  heure: ""
+  titre: "23e soirée du Laetare"
+  lieu: "Chapiteau de la place de Welkenraedt"
+  organisateur: "Les Bulex"
+  infos: "Heure à venir"

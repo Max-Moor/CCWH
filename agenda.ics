@@ -1,0 +1,62 @@
+---
+layout: null
+permalink: /agenda.ics
+sitemap: false
+---
+{%- comment -%}
+  Fichier agenda (.ics) généré automatiquement à partir de _data/agenda.yml.
+  Ne pas modifier ce fichier : modifier _data/agenda.yml.
+{%- endcomment -%}
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CCWH//Agenda//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Carnaval Welkenraedt-Herbesthal
+X-WR-TIMEZONE:Europe/Brussels
+BEGIN:VTIMEZONE
+TZID:Europe/Brussels
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+{% assign tous = site.data.agenda | sort: "date" -%}
+{%- for e in tous -%}
+{%- assign jour = e.date | date: "%Y%m%d" -%}
+{%- capture desc -%}{% if e.organisateur != "" and e.organisateur %}Organisateur : {{ e.organisateur }}{% endif %}{% if e.infos != "" and e.infos %}{% if e.organisateur != "" and e.organisateur %}\n{% endif %}{{ e.infos }}{% endif %}{%- endcapture -%}
+BEGIN:VEVENT
+UID:ccwh-{{ jour }}-{{ e.titre | slugify: "latin" }}@ccwh
+DTSTAMP:{{ site.time | date: "%Y%m%dT%H%M%SZ" }}
+{% if e.heure != "" and e.heure -%}
+DTSTART;TZID=Europe/Brussels:{{ jour }}T{{ e.heure | remove: ":" }}00
+{% if e.fin != "" and e.fin -%}
+{%- assign jour_fin = jour -%}
+{%- if e.fin < e.heure %}{% assign s = e.date | date: "%s" | plus: 86400 %}{% assign jour_fin = s | date: "%Y%m%d" %}{% endif -%}
+DTEND;TZID=Europe/Brussels:{{ jour_fin }}T{{ e.fin | remove: ":" }}00
+{% else -%}
+DURATION:PT4H
+{% endif -%}
+{%- else -%}
+{%- assign s = e.date | date: "%s" | plus: 86400 -%}
+DTSTART;VALUE=DATE:{{ jour }}
+DTEND;VALUE=DATE:{{ s | date: "%Y%m%d" }}
+{% endif -%}
+SUMMARY:{{ e.titre | replace: ",", "\," | replace: ";", "\;" }}
+{% if e.lieu != "" and e.lieu %}LOCATION:{{ e.lieu | replace: ",", "\," | replace: ";", "\;" }}
+{% endif -%}
+{% if desc != "" %}DESCRIPTION:{{ desc | replace: ",", "\," | replace: ";", "\;" }}
+{% endif -%}
+END:VEVENT
+{% endfor -%}
+END:VCALENDAR

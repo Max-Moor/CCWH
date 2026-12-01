@@ -17,6 +17,7 @@ layout: base
     <nav class="ccwh-menu-espace" aria-label="Menu de l'espace comité">
       <a class="actif" href="{{ '/espace-comite/' | relative_url }}">{% include icone.html nom="tableau" %}Tableau de bord</a>
       <a href="{{ '/pv/' | relative_url }}">{% include icone.html nom="pv" %}Procès-verbaux</a>
+      <a href="{{ '/evenements/' | relative_url }}">{% include icone.html nom="calendrier" %}Agenda des sorties</a>
       <a href="{{ '/documents/' | relative_url }}">{% include icone.html nom="dossier" %}Documents officiels</a>
       <a href="{{ '/documents/contrats/' | relative_url }}">{% include icone.html nom="contrat" %}Contrats</a>
       <a href="{{ '/comite/' | relative_url }}">{% include icone.html nom="membres" %}Membres et rôles</a>
@@ -92,6 +93,7 @@ layout: base
             <li><strong class="ccwh-agenda-date">{{ d.date }}</strong><span class="ccwh-liste-texte">{{ d.titre }}{% if d.exemple %} <span class="ccwh-exemple">Exemple</span>{% endif %}</span></li>
             {%- endfor -%}
           </ul>
+          <a href="{{ '/evenements/' | relative_url }}">Agenda des sorties (invitations reçues) →</a>
         </section>
       </div>
 
