@@ -39,7 +39,8 @@
         bouton.hidden = true; return;
       }
       if (OneSignal.Notifications.permission && OneSignal.User.PushSubscription.optedIn) {
-        texte.textContent = "✅ Notifications activées sur cet appareil.";
+        var id = OneSignal.User.PushSubscription.id || "";
+        texte.textContent = "✅ Notifications activées sur cet appareil." + (id ? " (n° " + id.slice(0, 8) + ")" : "");
         bouton.hidden = true; return;
       }
       bouton.hidden = false;
