@@ -44,7 +44,7 @@ appli:
 # Coller ici l'App ID trouvé sur onesignal.com : Settings > Keys & IDs.
 # Tant que c'est vide, le bouton « Activer les notifications » reste caché.
 onesignal:
-  app_id: ""   # [À compléter] exemple : "12345678-abcd-...."
+  app_id: "b682eac3-c6a6-4cce-9c3a-04389ed919a3"
 
 # Les procès-verbaux sont rangés dans le dossier _pv
 collections:
