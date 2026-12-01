@@ -11,6 +11,14 @@
 #   lieu:        salle et adresse
 #   organisateur: la société ou le comité qui invite
 #   infos:       une courte remarque publique (facultatif)
+#   album:       lien vers un album photos partagé (Google Photos…), facultatif
+#   photos:      photos mises dans assets/images/photos/ (facultatif), par exemple :
+#                  photos:
+#                    - fichier: /assets/images/photos/2027-03-06-cortege-1.jpg
+#                      legende: "Le char du comité"
+#
+# Les boutons Itinéraire et Waze apparaissent tout seuls à partir du « lieu » :
+# mettre l'adresse la plus complète possible (rue, numéro, commune).
 #
 # ⚠️ Ce fichier est PUBLIC : jamais d'e-mail, de téléphone, d'IBAN ni de délai interne ici.
 

@@ -26,5 +26,28 @@
       {%- endif %}
     </ul>
     {%- if e.infos != "" and e.infos %}<p class="ccwh-discret">{{ e.infos }}</p>{% endif %}
+    {%- assign quand = e.date | date: "%d/%m/%Y" -%}
+    {%- assign nom_complet = e.titre | append: " (" | append: quand | append: ")" -%}
+    <div class="ccwh-agenda-actions">
+      {%- if e.lieu != "" and e.lieu %}
+      <a class="ccwh-action ccwh-action-futur" href="https://www.google.com/maps/search/?api=1&amp;query={{ e.lieu | url_encode }}" target="_blank" rel="noopener">{% include icone.html nom="itineraire" taille=16 %}Itinéraire</a>
+      <a class="ccwh-action ccwh-action-futur" href="https://waze.com/ul?q={{ e.lieu | url_encode }}&amp;navigate=yes" target="_blank" rel="noopener">{% include icone.html nom="carte" taille=16 %}Waze</a>
+      {%- endif %}
+      {%- if site.presences.formulaire != "" and site.presences.formulaire %}
+      {%- assign nom_encode = nom_complet | url_encode -%}
+      <a class="ccwh-action ccwh-action-futur" href="{{ site.presences.formulaire }}?usp=pp_url&amp;{{ site.presences.champ_evenement }}={{ nom_encode }}" target="_blank" rel="noopener">{% include icone.html nom="coche" taille=16 %}Présence et covoiturage</a>
+      {%- endif %}
+      {%- if e.album != "" and e.album %}
+      <a class="ccwh-action" href="{{ e.album }}" target="_blank" rel="noopener">{% include icone.html nom="photo" taille=16 %}Album photos</a>
+      {%- endif %}
+    </div>
+    {%- if e.photos and e.photos.size > 0 %}
+    <div class="ccwh-agenda-photos">
+      {%- for p in e.photos limit: 4 %}
+      <a href="{{ p.fichier | relative_url }}" target="_blank"><img src="{{ p.fichier | relative_url }}" alt="{{ p.legende | default: e.titre | escape }}" loading="lazy"></a>
+      {%- endfor %}
+      {%- if e.photos.size > 4 %}<a class="ccwh-plus-photos" href="{{ '/galerie/' | relative_url }}">+{{ e.photos.size | minus: 4 }}</a>{% endif %}
+    </div>
+    {%- endif %}
   </div>
 </li>

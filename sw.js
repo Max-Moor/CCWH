@@ -24,6 +24,8 @@ const A_PRECHARGER = [
   {{ site.appli.page_de_demarrage | relative_url | jsonify }},
   {{ "/pv/" | relative_url | jsonify }},
   {{ "/evenements/" | relative_url | jsonify }},
+  {{ "/galerie/" | relative_url | jsonify }},
+  {{ "/agenda.ics" | relative_url | jsonify }},
   {{ "/documents/" | relative_url | jsonify }},
   {{ "/installer/" | relative_url | jsonify }},
   PAGE_HORS_LIGNE,

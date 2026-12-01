@@ -1,0 +1,32 @@
+# Rappels automatiques : chaque jour vers 18h (heure belge), une notification
+# est envoyée pour chaque événement du lendemain (_data/agenda.yml).
+# Pour essayer tout de suite : onglet Actions > « Rappels de l'agenda » > Run workflow,
+# cocher « Envoyer une notification de test ».
+name: Rappels de l'agenda
+
+on:
+  schedule:
+    - cron: "0 17 * * *"   # 17:00 UTC = 18h en hiver, 19h en été
+  workflow_dispatch:
+    inputs:
+      test:
+        description: "Envoyer une notification de test"
+        type: boolean
+        default: true
+
+permissions:
+  contents: read
+
+jobs:
+  rappels:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pyyaml
+      - run: python scripts/rappels.py
+        env:
+          ONESIGNAL_REST_API_KEY: ${{ secrets.ONESIGNAL_REST_API_KEY }}
+          TEST: ${{ github.event_name == 'workflow_dispatch' && inputs.test }}
