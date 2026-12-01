@@ -9,6 +9,7 @@ noindex: true
   se modifie dans le fichier _data/espace_comite.yml.
   Pour l'instant cette page est en accès libre : rien de confidentiel ici.
 {%- endcomment -%}
+{% include prochain-evenement.html %}
 <aside class="ccwh-encart-appli">
   {% include icone.html nom="telephone" taille=28 %}
   <div>

@@ -1,0 +1,46 @@
+{%- comment -%}
+  Compte à rebours jusqu'au prochain événement de l'agenda (_data/agenda.yml).
+  Le choix du « prochain » se fait dans le navigateur : il reste juste
+  même si le site n'a pas été republié depuis plusieurs jours.
+{%- endcomment -%}
+{%- assign tous = site.data.agenda | sort: "date" -%}
+<section class="ccwh-decompte-agenda" id="ccwh-prochain" hidden>
+  <span class="ccwh-surtitre">Prochain rendez-vous</span>
+  <strong class="ccwh-decompte-titre" data-titre></strong>
+  <span class="ccwh-decompte-quand" data-quand></span>
+  <div class="ccwh-decompte-chiffres" aria-live="polite">
+    <div><strong data-u="j">0</strong><span>jours</span></div>
+    <div><strong data-u="h">0</strong><span>heures</span></div>
+    <div><strong data-u="m">0</strong><span>minutes</span></div>
+  </div>
+  <a class="ccwh-decompte-lien" href="{{ '/evenements/' | relative_url }}">Tout l’agenda →</a>
+</section>
+<script>
+(function () {
+  var evts = [
+    {%- for e in tous %}
+    { d: {{ e.date | date: "%Y-%m-%d" | jsonify }}, h: {{ e.heure | default: "" | jsonify }}, t: {{ e.titre | jsonify }}, l: {{ e.lieu | default: "" | jsonify }} }{% unless forloop.last %},{% endunless %}
+    {%- endfor %}
+  ];
+  var bloc = document.getElementById("ccwh-prochain");
+  var mois = ["janvier","février","mars","avril","mai","juin","juillet","août","septembre","octobre","novembre","décembre"];
+  function cible(e) { return new Date(e.d + "T" + (e.h || "00:00") + ":00"); }
+  function maj() {
+    var maintenant = new Date(), e = null;
+    for (var i = 0; i < evts.length; i++) {
+      var fin = cible(evts[i]); if (!evts[i].h) fin.setHours(23, 59);
+      if (fin >= maintenant) { e = evts[i]; break; }
+    }
+    if (!e) { bloc.hidden = true; return; }
+    var c = cible(e), reste = Math.max(0, c - maintenant), min = Math.floor(reste / 60000);
+    bloc.querySelector("[data-titre]").textContent = e.t;
+    bloc.querySelector("[data-quand]").textContent = c.getDate() + " " + mois[c.getMonth()] +
+      (e.h ? " à " + e.h.replace(":", "h") : "") + (e.l ? " · " + e.l : "");
+    bloc.querySelector('[data-u="j"]').textContent = Math.floor(min / 1440);
+    bloc.querySelector('[data-u="h"]').textContent = Math.floor(min / 60) % 24;
+    bloc.querySelector('[data-u="m"]').textContent = min % 60;
+    bloc.hidden = false;
+  }
+  maj(); setInterval(maj, 30000);
+})();
+</script>

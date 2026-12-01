@@ -157,6 +157,48 @@ Le site s'installe comme une application, gratuitement, sans App Store ni Play S
 - **Send to Test Device** pour essayer, puis **Review and Send**.
 - Pas de données personnelles dans les messages.
 
+### Rappels automatiques la veille
+
+- Chaque jour vers 18h, GitHub envoie une notification pour chaque événement du lendemain (`_data/agenda.yml`).
+- **À faire une seule fois** : dans OneSignal, *Settings* > *Keys & IDs*, copier la **REST API Key**.
+- Sur github.com : dépôt > *Settings* > *Secrets and variables* > *Actions* > **New repository secret**.
+  Nom : `ONESIGNAL_REST_API_KEY`, valeur : la clé copiée. Ne jamais la mettre dans un fichier du site.
+- Essayer : onglet **Actions** > « Rappels de l'agenda » > **Run workflow** (case « test » cochée).
+- Sans ce secret, rien n'est envoyé (aucune erreur).
+
+### Itinéraire, compte à rebours, hors ligne
+
+- Chaque événement à venir a des boutons **Itinéraire** (Google Maps) et **Waze**, calculés à partir du `lieu`.
+  Mettre l'adresse la plus complète possible.
+- Le **compte à rebours** du prochain rendez-vous s'affiche en haut de l'agenda et de l'espace comité.
+- **Hors ligne** : l'agenda, la galerie et les pages déjà ouvertes restent lisibles ; un bandeau jaune le signale.
+
+### Galerie photos
+
+- Envoyer les photos dans `assets/images/photos/` (format `.jpg`, moins de 500 Ko chacune).
+- Dans `_data/agenda.yml`, sous l'événement, ajouter `photos:` (une ligne `- fichier:` par photo)
+  ou `album:` (lien vers un album partagé). Elles apparaissent sur l'agenda et sur `/galerie/`.
+- Site public : seulement des photos de groupe ou de cortège, avec l'accord des personnes reconnaissables.
+
+### Présences et covoiturage (version provisoire)
+
+En attendant une vraie connexion des membres, les réponses passent par un **Google Form privé** du comité :
+rien n'est publié sur le site.
+
+1. Créer un Google Form « Présences CCWH » avec ces questions :
+   - **Événement** (réponse courte), rempli automatiquement par le site ;
+   - **Prénom** (réponse courte) ;
+   - **Je viens ?** (choix : Oui / Non / Peut-être) ;
+   - **Covoiturage** (choix : Je propose des places / Je cherche une place / Pas besoin) ;
+   - **Places libres** et **Départ de** (village), facultatifs.
+2. Menu ⋮ > **Obtenir le lien prérempli** : écrire « TEST » dans *Événement*, puis *Obtenir le lien*.
+   Le lien contient `entry.123456789=TEST` : noter `entry.123456789`.
+3. Dans `_config.yml`, rubrique `presences` : `formulaire` = le lien qui se termine par `/viewform`,
+   `champ_evenement` = `entry.123456789`.
+4. Les réponses arrivent dans l'onglet *Réponses* du Form (ou une Google Sheet), visible par le comité seulement.
+
+Le bouton « Présence et covoiturage » apparaît alors sous chaque événement à venir.
+
 ---
 
 ## 6. Changer le menu ou le titre du site

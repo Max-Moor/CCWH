@@ -514,6 +514,49 @@ li.fait .ccwh-case { background: $ccwh-bordeaux; }
   .ccwh-encart-appli { flex-wrap: wrap; }
 }
 
+// ----- Agenda : boutons Itinéraire / Waze / Présence, photos -----
+.ccwh-agenda-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+.ccwh-action {
+  display: inline-flex; align-items: center; gap: 6px;
+  min-height: 36px; padding: 0 14px;
+  border: 1px solid $ccwh-bordure; border-radius: 999px;
+  background: $ccwh-blanc; color: $ccwh-bordeaux; font-weight: 600; font-size: .9rem;
+  text-decoration: none;
+  &:hover { border-color: $ccwh-bordeaux; text-decoration: none; }
+}
+.ccwh-agenda-passes .ccwh-action-futur { display: none; }
+.ccwh-agenda-photos { display: flex; gap: 6px; margin-top: 10px; }
+.ccwh-agenda-photos img, .ccwh-plus-photos {
+  width: 64px; height: 64px; object-fit: cover; border-radius: 8px; display: flex;
+  align-items: center; justify-content: center; background: $ccwh-bordure; font-weight: 700;
+}
+.ccwh-galerie-evenement { margin-bottom: 32px; }
+.ccwh-galerie-grille { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 10px; }
+.ccwh-galerie-grille figure { margin: 0; }
+.ccwh-galerie-grille img { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 10px; display: block; }
+.ccwh-galerie-grille figcaption { font-size: .85rem; margin-top: 4px; }
+
+// ----- Compte à rebours du prochain rendez-vous -----
+.ccwh-decompte-agenda {
+  display: flex; flex-direction: column; gap: 4px;
+  margin: 0 0 24px; padding: 20px 22px;
+  background: $ccwh-bordeaux; color: $ccwh-blanc; border-radius: 18px;
+  .ccwh-surtitre { color: rgba(255,255,255,.8); }
+  .ccwh-decompte-titre { font-size: 1.25rem; }
+  .ccwh-decompte-quand { color: rgba(255,255,255,.85); }
+  .ccwh-decompte-lien { color: $ccwh-blanc; margin-top: 8px; font-weight: 600; }
+}
+.ccwh-decompte-chiffres {
+  display: flex; gap: 10px; margin-top: 10px;
+  div { background: rgba(255,255,255,.14); border-radius: 12px; padding: 8px 14px; text-align: center; min-width: 64px; }
+  strong { display: block; font-size: 1.6rem; line-height: 1.1; }
+  span { font-size: .8rem; }
+}
+
+// ----- Bandeau hors ligne -----
+.ccwh-bandeau-hors-ligne { display: none; margin: 0; padding: 8px 16px; background: #fff3cd; color: #5c4400; text-align: center; font-size: .9rem; }
+.ccwh-hors-ligne .ccwh-bandeau-hors-ligne { display: block; }
+
 // ----- Bas de page -----
 .ccwh-pied { background: #3d1117; color: #f3e4e6; margin-top: 48px; font-size: 15px; }
 .ccwh-accueil + .ccwh-pied, .ccwh-plein + .ccwh-pied { margin-top: 0; }

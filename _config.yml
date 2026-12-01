@@ -46,6 +46,16 @@ appli:
 onesignal:
   app_id: "b682eac3-c6a6-4cce-9c3a-04389ed919a3"
 
+# ------------------------------------------------------------------
+# Présences et covoiturage (version provisoire, sans connexion)
+# ------------------------------------------------------------------
+# Les réponses vont dans un Google Form du comité (privé), PAS sur le site.
+# Mode d'emploi dans le README, rubrique « Présences et covoiturage ».
+# Tant que « formulaire » est vide, les boutons ne s'affichent pas.
+presences:
+  formulaire: ""        # lien du formulaire, se termine par /viewform
+  champ_evenement: ""   # par exemple entry.123456789 (la question « Événement »)
+
 # Les procès-verbaux sont rangés dans le dossier _pv
 collections:
   pv:
@@ -73,3 +83,4 @@ exclude:
   - Gemfile.lock
   - _modeles/
   - vendor/
+  - scripts/

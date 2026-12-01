@@ -15,6 +15,10 @@ Les événements passés sont rangés plus bas, en archive.</p>
 <p><a class="ccwh-btn ccwh-btn-bordeaux" href="{{ '/agenda.ics' | relative_url }}" download>{% include icone.html nom="telecharger" %} Ajouter à mon agenda (.ics)</a>
 <br><span class="ccwh-discret">Le fichier s'ouvre dans Google Agenda, Outlook ou le calendrier du téléphone.</span></p>
 
+{% include prochain-evenement.html %}
+
+<p><a href="{{ '/galerie/' | relative_url }}">{% include icone.html nom="photo" %} Galerie photos des sorties</a></p>
+
 <h2 id="a-venir">À venir</h2>
 <ul class="ccwh-agenda" id="liste-a-venir">
 {%- for e in tous -%}
