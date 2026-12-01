@@ -1,0 +1,32 @@
+---
+layout: null
+permalink: /manifest.webmanifest
+---
+{%- comment -%}
+  Carte d'identité de l'application (nom, icônes, couleurs, page de démarrage).
+  Les réglages se changent dans _config.yml, rubrique « appli ».
+{%- endcomment -%}
+{%- assign a = site.appli -%}
+{
+  "id": {{ "/" | relative_url | jsonify }},
+  "name": {{ a.nom | jsonify }},
+  "short_name": {{ a.nom_court | jsonify }},
+  "description": {{ site.description | strip | jsonify }},
+  "lang": "fr-BE",
+  "dir": "ltr",
+  "start_url": {{ a.page_de_demarrage | append: "?source=appli" | relative_url | jsonify }},
+  "scope": {{ "/" | relative_url | jsonify }},
+  "display": "standalone",
+  "theme_color": {{ a.couleur | jsonify }},
+  "background_color": {{ a.fond | jsonify }},
+  "icons": [
+    { "src": {{ "/assets/images/appli/icone-192.png" | relative_url | jsonify }}, "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": {{ "/assets/images/appli/icone-512.png" | relative_url | jsonify }}, "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": {{ "/assets/images/appli/icone-maskable-512.png" | relative_url | jsonify }}, "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Espace comité", "url": {{ "/espace-comite/" | relative_url | jsonify }} },
+    { "name": "Procès-verbaux", "url": {{ "/pv/" | relative_url | jsonify }} },
+    { "name": "Événements", "url": {{ "/evenements/" | relative_url | jsonify }} }
+  ]
+}

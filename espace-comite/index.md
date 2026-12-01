@@ -9,3 +9,12 @@ noindex: true
   se modifie dans le fichier _data/espace_comite.yml.
   Pour l'instant cette page est en accès libre : rien de confidentiel ici.
 {%- endcomment -%}
+<aside class="ccwh-encart-appli">
+  {% include icone.html nom="telephone" taille=28 %}
+  <div>
+    <strong>Mettez l’espace comité sur votre téléphone</strong>
+    <span>Gratuit, sans store, et lisible même sans réseau.</span>
+  </div>
+  <a class="ccwh-btn ccwh-btn-bordeaux" href="{{ '/installer/' | relative_url }}">Installer l’appli</a>
+</aside>
+{% include notifications.html %}

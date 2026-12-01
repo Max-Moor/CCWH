@@ -1,0 +1,47 @@
+{%- comment -%}
+  Active l'appli : enregistre le service worker (fonctionnement hors ligne)
+  et gère le bouton « Installer » des pages qui en ont un.
+{%- endcomment -%}
+<script>
+  if ("serviceWorker" in navigator) {
+    window.addEventListener("load", function () {
+      navigator.serviceWorker.register({{ "/sw.js" | relative_url | jsonify }}, { scope: {{ "/" | relative_url | jsonify }} }).catch(function () {});
+    });
+  }
+  // Android / ordinateur : le navigateur propose l'installation, on la garde pour le bouton.
+  window.addEventListener("beforeinstallprompt", function (e) {
+    e.preventDefault();
+    window.ccwhInstall = e;
+    document.querySelectorAll("[data-ccwh-installer]").forEach(function (b) { b.hidden = false; });
+  });
+  document.addEventListener("click", function (e) {
+    var b = e.target.closest && e.target.closest("[data-ccwh-installer]");
+    if (!b || !window.ccwhInstall) return;
+    window.ccwhInstall.prompt();
+    window.ccwhInstall.userChoice.finally(function () { window.ccwhInstall = null; b.hidden = true; });
+  });
+  document.documentElement.classList.toggle("ccwh-dans-appli",
+    window.matchMedia("(display-mode: standalone)").matches || window.navigator.standalone === true);
+</script>
+
+{%- if site.onesignal.app_id != "" and site.onesignal.app_id %}
+{%- comment -%}
+  Notifications push (OneSignal). L'App ID se règle dans _config.yml.
+  OneSignal réutilise notre service worker sw.js (sous-chemin du site, ex. /CCWH/).
+{%- endcomment -%}
+{%- assign sw_chemin = "/sw.js" | relative_url | remove_first: "/" -%}
+<script src="https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js" defer></script>
+<script>
+  window.OneSignalDeferred = window.OneSignalDeferred || [];
+  OneSignalDeferred.push(async function (OneSignal) {
+    await OneSignal.init({
+      appId: {{ site.onesignal.app_id | jsonify }},
+      serviceWorkerPath: {{ sw_chemin | jsonify }},
+      serviceWorkerParam: { scope: {{ "/" | relative_url | jsonify }} },
+      notifyButton: { enable: false }
+    });
+    window.ccwhOneSignal = OneSignal;
+    document.dispatchEvent(new Event("ccwh-notifs-pret"));
+  });
+</script>
+{%- endif %}

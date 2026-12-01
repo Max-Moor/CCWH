@@ -125,6 +125,40 @@ une croix rouge = erreur, souvent une faute de frappe dans le bloc `---` en haut
 
 ---
 
+## Appli sur téléphone (PWA)
+
+Le site s'installe comme une application, gratuitement, sans App Store ni Play Store.
+
+- Mode d'emploi pour les membres : page **`/installer/`** du site (lien dans l'espace comité et en bas de page).
+- L'icône ouvre l'**espace comité**. Pour changer : `_config.yml`, rubrique `appli`, ligne `page_de_demarrage`.
+- Hors ligne : les pages déjà ouvertes restent lisibles sans réseau (fichier `sw.js`, rien à modifier).
+- Icônes : `assets/images/appli/` (tirées du logo). Carte d'identité de l'appli : `manifest.webmanifest`.
+- **Connexion des membres (plus tard)** : si on protège l'espace comité (par ex. Cloudflare Access),
+  l'appli continue de marcher. Le service worker ne garde jamais en mémoire une page de connexion,
+  et il suffit de changer `page_de_demarrage` si l'espace déménage.
+
+### Notifications push (OneSignal, gratuit)
+
+**Mise en place (une seule fois)**
+
+- Sur onesignal.com : *New App* > *Web*, type **Typical Site**.
+- *Site URL* : `https://max-moor.github.io` (sans `/CCWH`). Icône : `assets/images/appli/icone-192.png`.
+- Ne pas télécharger leurs fichiers de service worker : le site a déjà le sien (`sw.js`), branché sur OneSignal.
+- Copier l'**App ID** (*Settings* > *Keys & IDs*) dans `_config.yml`, ligne `app_id` de la rubrique `onesignal`.
+- Le bouton « Activer les notifications » apparaît alors dans l'espace comité.
+- iPhone : il faut d'abord **installer l'appli** (iOS 16.4 ou plus), puis l'ouvrir et toucher le bouton.
+
+**Envoyer une notification**
+
+- onesignal.com > l'appli CCWH > **Messages** > **New Message** > **New Push**.
+- *Audience* : **Subscribed Users** (tous les abonnés).
+- Écrire un **titre** court et le **message** (ex. « Réunion jeudi 20h, salle X »).
+- *Launch URL* (facultatif) : la page à ouvrir, ex. `https://max-moor.github.io/CCWH/pv/`.
+- **Send to Test Device** pour essayer, puis **Review and Send**.
+- Pas de données personnelles dans les messages.
+
+---
+
 ## 6. Changer le menu ou le titre du site
 
 Ouvrir `_config.yml` :
