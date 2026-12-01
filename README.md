@@ -121,6 +121,20 @@ une croix rouge = erreur, souvent une faute de frappe dans le bloc `---` en haut
 
 ---
 
+## Appli sur téléphone (PWA)
+
+Le site s'installe comme une application, gratuitement, sans App Store ni Play Store.
+
+- Mode d'emploi pour les membres : page **`/installer/`** du site (lien dans l'espace comité et en bas de page).
+- L'icône ouvre l'**espace comité**. Pour changer : `_config.yml`, rubrique `appli`, ligne `page_de_demarrage`.
+- Hors ligne : les pages déjà ouvertes restent lisibles sans réseau (fichier `sw.js`, rien à modifier).
+- Icônes : `assets/images/appli/` (tirées du logo). Carte d'identité de l'appli : `manifest.webmanifest`.
+- **Connexion des membres (plus tard)** : si on protège l'espace comité (par ex. Cloudflare Access),
+  l'appli continue de marcher. Le service worker ne garde jamais en mémoire une page de connexion,
+  et il suffit de changer `page_de_demarrage` si l'espace déménage.
+
+---
+
 ## 6. Changer le menu ou le titre du site
 
 Ouvrir `_config.yml` :

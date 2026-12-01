@@ -27,6 +27,19 @@ header_pages:
   - documents/index.md
   - comite/index.md
 
+# ------------------------------------------------------------------
+# Application (site installable sur téléphone, « PWA »)
+# ------------------------------------------------------------------
+# page_de_demarrage : la page qui s'ouvre quand on touche l'icône.
+# Si l'espace comité déménage plus tard (par ex. /intranet/ avec connexion),
+# il suffit de changer cette ligne.
+appli:
+  nom: "CCWH – Comité du Carnaval"
+  nom_court: "CCWH"
+  page_de_demarrage: /espace-comite/
+  couleur: "#812731"
+  fond: "#812731"
+
 # Les procès-verbaux sont rangés dans le dossier _pv
 collections:
   pv:
@@ -53,3 +66,4 @@ exclude:
   - Gemfile
   - Gemfile.lock
   - _modeles/
+  - vendor/

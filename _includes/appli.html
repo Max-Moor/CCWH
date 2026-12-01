@@ -1,0 +1,25 @@
+{%- comment -%}
+  Active l'appli : enregistre le service worker (fonctionnement hors ligne)
+  et gère le bouton « Installer » des pages qui en ont un.
+{%- endcomment -%}
+<script>
+  if ("serviceWorker" in navigator) {
+    window.addEventListener("load", function () {
+      navigator.serviceWorker.register({{ "/sw.js" | relative_url | jsonify }}, { scope: {{ "/" | relative_url | jsonify }} }).catch(function () {});
+    });
+  }
+  // Android / ordinateur : le navigateur propose l'installation, on la garde pour le bouton.
+  window.addEventListener("beforeinstallprompt", function (e) {
+    e.preventDefault();
+    window.ccwhInstall = e;
+    document.querySelectorAll("[data-ccwh-installer]").forEach(function (b) { b.hidden = false; });
+  });
+  document.addEventListener("click", function (e) {
+    var b = e.target.closest && e.target.closest("[data-ccwh-installer]");
+    if (!b || !window.ccwhInstall) return;
+    window.ccwhInstall.prompt();
+    window.ccwhInstall.userChoice.finally(function () { window.ccwhInstall = null; b.hidden = true; });
+  });
+  document.documentElement.classList.toggle("ccwh-dans-appli",
+    window.matchMedia("(display-mode: standalone)").matches || window.navigator.standalone === true);
+</script>

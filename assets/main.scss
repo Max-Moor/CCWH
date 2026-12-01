@@ -485,6 +485,32 @@ li.fait .ccwh-case { background: $ccwh-bordeaux; }
   }
 }
 
+// ----- Appli installable (/installer/ et encart de l'espace comité) -----
+.ccwh-encart-appli {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-top: 24px;
+  padding: 18px 20px;
+  background: $ccwh-blanc;
+  border: 2px dashed $ccwh-bordeaux;
+  border-radius: 16px;
+  color: $ccwh-bordeaux;
+  div { flex: 1; display: flex; flex-direction: column; gap: 2px; color: $text-color; }
+  strong { color: $ccwh-bordeaux; }
+}
+.ccwh-btn-installer { margin: 8px 0 24px; border: 0; cursor: pointer; font-size: 1rem; }
+.ccwh-btn-installer[hidden] { display: none; }
+.ccwh-deja-installee { display: none; }
+// Dans l'appli installée : on cache les invitations à l'installer
+.ccwh-dans-appli {
+  .ccwh-encart-appli, .ccwh-lien-installer, .ccwh-btn-installer { display: none; }
+  .ccwh-deja-installee { display: block; }
+}
+@media (max-width: 600px) {
+  .ccwh-encart-appli { flex-wrap: wrap; }
+}
+
 // ----- Bas de page -----
 .ccwh-pied { background: #3d1117; color: #f3e4e6; margin-top: 48px; font-size: 15px; }
 .ccwh-accueil + .ccwh-pied, .ccwh-plein + .ccwh-pied { margin-top: 0; }
