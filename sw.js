@@ -63,6 +63,8 @@ self.addEventListener("fetch", (event) => {
   if (req.method !== "GET") return;
   const url = new URL(req.url);
   if (url.origin !== self.location.origin || !url.pathname.startsWith(BASE)) return;
+  // Espace comité (protégé par connexion) : jamais de copie sur le téléphone, toujours en direct.
+  if (url.pathname.startsWith(BASE + "espace-comite") || url.pathname.startsWith(BASE + "intranet") || url.pathname.startsWith("/cdn-cgi/")) return;
 
   if (req.mode === "navigate") {
     event.respondWith(

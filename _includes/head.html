@@ -1,6 +1,12 @@
 {%- comment -%} Copie de l'en-tête HTML du thème minima, avec le favicon du comité. {%- endcomment -%}
 <head>
   <meta charset="utf-8">
+  {%- if site.redirection_vers and site.redirection_vers != "" %}
+  {%- assign nouvelle_adresse = site.redirection_vers | append: page.url %}
+  <meta http-equiv="refresh" content="0; url={{ nouvelle_adresse }}">
+  <link rel="canonical" href="{{ nouvelle_adresse }}">
+  <script>location.replace({{ nouvelle_adresse | jsonify }} + location.search + location.hash);</script>
+  {%- endif %}
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   {%- seo -%}
