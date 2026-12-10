@@ -30,9 +30,10 @@ header_pages:
 # ------------------------------------------------------------------
 # Espace membres privé (documents confidentiels, PV complets)
 # ------------------------------------------------------------------
-# Hébergé à part (dépôt privé CCWH-intranet + Cloudflare Access).
+# Contenu dans le dépôt privé CCWH-intranet, publié sur /intranet/ du site
+# Cloudflare (ccwh-carnaval.pages.dev), protégé par Cloudflare Access.
 # Ne JAMAIS mettre de document confidentiel dans ce dépôt public.
-espace_membres_url: "https://ccwh-intranet.pages.dev/"
+espace_membres_url: "https://ccwh-carnaval.pages.dev/intranet/"
 
 # ------------------------------------------------------------------
 # Application (site installable sur téléphone, « PWA »)
