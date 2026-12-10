@@ -28,6 +28,13 @@ header_pages:
   - comite/index.md
 
 # ------------------------------------------------------------------
+# Espace membres privé (documents confidentiels, PV complets)
+# ------------------------------------------------------------------
+# Hébergé à part (dépôt privé CCWH-intranet + Cloudflare Access).
+# Ne JAMAIS mettre de document confidentiel dans ce dépôt public.
+espace_membres_url: "https://ccwh-intranet.pages.dev/"
+
+# ------------------------------------------------------------------
 # Application (site installable sur téléphone, « PWA »)
 # ------------------------------------------------------------------
 # page_de_demarrage : la page qui s'ouvre quand on touche l'icône.
