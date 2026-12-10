@@ -28,12 +28,16 @@ header_pages:
   - comite/index.md
 
 # ------------------------------------------------------------------
-# Espace membres privé (documents confidentiels, PV complets)
+# Site unique (Cloudflare) : https://ccwh-carnaval.pages.dev
 # ------------------------------------------------------------------
-# Contenu dans le dépôt privé CCWH-intranet, publié sur /intranet/ du site
-# Cloudflare (ccwh-carnaval.pages.dev), protégé par Cloudflare Access.
-# Ne JAMAIS mettre de document confidentiel dans ce dépôt public.
-espace_membres_url: "https://ccwh-carnaval.pages.dev/intranet/"
+# Le vrai site est publié par Cloudflare (dépôt privé CCWH-intranet).
+# Là-bas, l'Espace comité est protégé : connexion par e-mail, accès donné par Max,
+# et les documents confidentiels y sont ajoutés (jamais dans ce dépôt public).
+# Ici (GitHub Pages), chaque page redirige vers la même page du site Cloudflare.
+# Pour couper la redirection : mettre redirection_vers: ""
+redirection_vers: "https://ccwh-carnaval.pages.dev"
+# Mis à true automatiquement sur Cloudflare (ne pas changer ici).
+espace_protege: false
 
 # ------------------------------------------------------------------
 # Application (site installable sur téléphone, « PWA »)

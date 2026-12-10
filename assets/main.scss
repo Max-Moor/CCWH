@@ -643,3 +643,10 @@ li.fait .ccwh-case { background: $ccwh-bordeaux; }
   .ccwh-agenda-corps { padding: 12px 14px; }
 }
 [hidden] { display: none !important; }
+
+/* Documents confidentiels (espace comité protégé) */
+.ccwh-docs-prives { margin: 0 0 1.5rem; }
+.ccwh-docs-prives h2 { display: flex; align-items: center; gap: .4rem; }
+.ccwh-docs-prives li { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; }
+.ccwh-docs-prives .ccwh-liste-texte { flex: 1 1 240px; }
+.ccwh-docs-prives .ccwh-btn { padding: .35rem .9rem; font-size: .9rem; }

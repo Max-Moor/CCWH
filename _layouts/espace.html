@@ -9,9 +9,15 @@ layout: base
 {%- assign r = e.prochaine_reunion -%}
 <div class="ccwh-espace ccwh-conteneur">
 
+  {%- if site.espace_protege %}
+  <p class="ccwh-avertissement">{% include icone.html nom="cadenas" %}
+    <span><strong>Espace réservé aux membres.</strong> Merci de ne pas transférer ces documents en dehors du comité. <a href="/cdn-cgi/access/logout">Se déconnecter</a></span>
+  </p>
+  {%- else %}
   <p class="ccwh-avertissement">{% include icone.html nom="alerte" %}
     <span><strong>Accès libre pour l’instant.</strong> Tout ce qui est publié ici est visible par n’importe qui sur internet&#160;: n’y mettez ni coordonnées, ni montants, ni contrats signés, ni rien de personnel.</span>
   </p>
+  {%- endif %}
 
   <div class="ccwh-espace-grille">
     <nav class="ccwh-menu-espace" aria-label="Menu de l'espace comité">
@@ -47,6 +53,25 @@ layout: base
         <a class="ccwh-btn ccwh-btn-blanc" href="{{ r.ordre_du_jour | relative_url }}">Ordre du jour</a>
         {%- endif -%}
       </section>
+
+      {%- comment -%}
+        Documents confidentiels : la liste vient du dépôt PRIVÉ (fichier documents_prives.yml),
+        ajoutée seulement sur le site Cloudflare protégé. Ici, sur le dépôt public, elle est vide.
+      {%- endcomment -%}
+      {%- if site.espace_protege and site.data.documents_prives %}
+      <section class="ccwh-carte ccwh-docs-prives">
+        <h2>{% include icone.html nom="cadenas" %} Documents confidentiels</h2>
+        <ul class="ccwh-liste">
+          {%- for d in site.data.documents_prives %}
+          <li>
+            <span class="ccwh-liste-texte"><strong>{{ d.titre }}</strong>{% if d.date %} <span class="ccwh-discret">· {{ d.date | date: "%d/%m/%Y" }}</span>{% endif %}</span>
+            {%- if d.html %}<a class="ccwh-btn ccwh-btn-bordeaux" href="{{ '/espace-comite/documents/' | append: d.html | relative_url }}">Lire</a>{% endif %}
+            {%- if d.pdf %}<a class="ccwh-btn" href="{{ '/espace-comite/documents/' | append: d.pdf | relative_url }}" download>PDF</a>{% endif %}
+          </li>
+          {%- endfor %}
+        </ul>
+      </section>
+      {%- endif %}
 
       <div class="ccwh-grille-espace">
         <section class="ccwh-carte">
