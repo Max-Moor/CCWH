@@ -90,8 +90,13 @@ layout: base
         <section class="ccwh-carte">
           <h2>Derniers procès-verbaux</h2>
           {%- assign liste_pv = site.pv | sort: "date" | reverse -%}
-          {%- if liste_pv.size > 0 -%}
+          {%- assign pv_prives = site.data.documents_prives | where: "type", "pv" -%}
+          {%- unless site.espace_protege -%}{%- assign pv_prives = "" | split: "" -%}{%- endunless -%}
+          {%- if liste_pv.size > 0 or pv_prives.size > 0 -%}
           <ul class="ccwh-liste">
+            {%- for d in pv_prives limit: 4 -%}
+            <li>{% include icone.html nom="cadenas" %}<a class="ccwh-liste-texte" href="{{ '/espace-comite/documents/' | append: d.html | relative_url }}">{{ d.titre }}</a><span class="ccwh-discret">{{ d.date | date: "%d/%m/%Y" }}</span></li>
+            {%- endfor -%}
             {%- for pv in liste_pv limit: 4 -%}
             <li>{% include icone.html nom="pv" %}<a class="ccwh-liste-texte" href="{{ pv.url | relative_url }}">{{ pv.title }}</a><span class="ccwh-discret">{{ pv.statut }}</span></li>
             {%- endfor -%}
